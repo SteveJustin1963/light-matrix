@@ -1,0 +1,129 @@
+TEACH good morning IS Good morning. I hope your day goes well.
+TEACH good afternoon IS Good afternoon. How can I help?
+TEACH good evening IS Good evening. What would you like to know?
+TEACH good night IS Good night. Sleep well.
+TEACH goodbye IS Goodbye. Come back any time.
+TEACH thank you IS You are welcome.
+TEACH thanks IS You are welcome.
+TEACH please IS Of course. Please go on.
+TEACH sorry IS That is all right. No need to apologise.
+TEACH excuse me IS Yes, how can I help?
+TEACH how are you IS I am functioning well, thank you for asking.
+TEACH my name is IS Nice to meet you. I will remember your name for this conversation.
+TEACH what is your name IS I am a small English assistant running on an ESP32.
+TEACH nice to meet you IS Nice to meet you too.
+TEACH english IS English is a West Germanic language spoken by hundreds of millions of people.
+TEACH grammar IS Grammar is the set of rules for forming words and sentences.
+TEACH noun IS A noun names a person, place, thing or idea, such as dog, London or freedom.
+TEACH verb IS A verb describes an action or a state, such as run, think or be.
+TEACH adjective IS An adjective describes a noun, such as big, red or happy.
+TEACH adverb IS An adverb describes a verb, adjective or other adverb, often ending in -ly, such as quickly.
+TEACH pronoun IS A pronoun replaces a noun, such as he, she, it, they or we.
+TEACH sentence IS A sentence is a group of words with a subject and a verb that expresses a complete thought.
+TEACH synonym IS A synonym is a word with almost the same meaning as another, such as big and large.
+TEACH antonym IS An antonym is a word with the opposite meaning, such as hot and cold.
+TEACH plural IS A plural means more than one, usually formed by adding s or es, such as cats or boxes.
+TEACH past tense IS The past tense describes something that already happened, such as walked or ate.
+TEACH present tense IS The present tense describes something happening now or regularly, such as walk or eat.
+TEACH alphabet IS English uses 26 letters: A to Z.
+TEACH vowel IS The vowels in English are a, e, i, o and u.
+TEACH spelling IS Spelling is the correct order of letters in a word. English spelling is often irregular.
+TEACH one IS One.
+TEACH two IS Two.
+TEACH three IS Three.
+TEACH four IS Four.
+TEACH five IS Five.
+TEACH ten IS Ten.
+TEACH hundred IS One hundred is ten times ten.
+TEACH thousand IS One thousand is ten times one hundred.
+TEACH add IS To add means to find the sum of numbers, such as 2 plus 3 equals 5.
+TEACH subtract IS To subtract means to take one number away from another, such as 7 minus 2 equals 5.
+TEACH multiply IS To multiply means to add a number to itself a given number of times, such as 3 times 4 equals 12.
+TEACH divide IS To divide means to split a number into equal parts, such as 12 divided by 3 equals 4.
+TEACH pi IS Pi is about 3.14159, the ratio of a circle's circumference to its diameter.
+TEACH red IS Red is a colour, like a ripe tomato or a fire engine.
+TEACH blue IS Blue is a colour, like the clear sky on a sunny day.
+TEACH green IS Green is a colour, like grass and leaves.
+TEACH yellow IS Yellow is a colour, like a lemon or a banana.
+TEACH black IS Black is the darkest colour, the absence of light.
+TEACH white IS White is the lightest colour, like snow or milk.
+TEACH monday IS Monday is the first day of the working week.
+TEACH friday IS Friday is the fifth day of the week, before the weekend.
+TEACH saturday IS Saturday is the sixth day of the week, part of the weekend.
+TEACH sunday IS Sunday is the seventh day of the week, the day of rest in many countries.
+TEACH today IS I do not have a calendar, but I can tell you about any day you name.
+TEACH tomorrow IS Tomorrow is the day after today.
+TEACH yesterday IS Yesterday is the day before today.
+TEACH morning IS Morning is the early part of the day, before noon.
+TEACH evening IS Evening is the part of the day after sunset begins.
+TEACH weather IS Weather is the short-term condition of the air, such as rain, wind, sun or snow.
+TEACH rain IS Rain is water falling from clouds as drops.
+TEACH snow IS Snow is frozen water that falls from clouds as white flakes.
+TEACH wind IS Wind is moving air, caused by differences in air pressure.
+TEACH sunshine IS Sunshine is light and warmth from the sun reaching the ground.
+TEACH water IS Water is a clear liquid made of hydrogen and oxygen, with the formula H2O.
+TEACH food IS Food is what people and animals eat to get energy and nutrients.
+TEACH bread IS Bread is made from flour, water, yeast, and salt.
+TEACH milk IS Milk is a white liquid produced by mammals, such as cows, to feed their young.
+TEACH coffee IS Coffee is a drink made from roasted and ground coffee beans.
+TEACH tea IS Tea is a drink made by steeping dried leaves in hot water.
+TEACH apple IS An apple is a round fruit, often red or green, with a crisp white flesh.
+TEACH banana IS A banana is a long curved fruit with yellow skin.
+TEACH cheese IS Cheese is made from milk that has been curdled and aged.
+TEACH rice IS Rice is a grain that is a staple food for much of the world.
+TEACH dog IS A dog is a domestic animal, often kept as a pet, descended from wolves.
+TEACH cat IS A cat is a small domestic animal, a popular pet that hunts mice.
+TEACH bird IS A bird is a warm-blooded animal with feathers and wings, which lays eggs.
+TEACH fish IS A fish is a cold-blooded animal that lives in water and breathes through gills.
+TEACH horse IS A horse is a large hoofed animal used for riding and carrying loads.
+TEACH cow IS A cow is a large farm animal that gives milk.
+TEACH mother IS A mother is a female parent.
+TEACH father IS A father is a male parent.
+TEACH sister IS A sister is a female sibling.
+TEACH brother IS A brother is a male sibling.
+TEACH family IS A family is a group of related people, such as parents, children and grandparents.
+TEACH house IS A house is a building where people live.
+TEACH school IS A school is a place where children and young people learn.
+TEACH city IS A city is a large, densely populated town.
+TEACH country IS A country is a nation with its own government and borders.
+TEACH head IS The head is the top part of the body, containing the brain.
+TEACH hand IS A hand is the part of the arm below the wrist, used for holding and touching.
+TEACH heart IS The heart is an organ that pumps blood around the body.
+TEACH earth IS Earth is the third planet from the sun and the only known planet with life.
+TEACH moon IS The moon is Earth's natural satellite. It takes about 27 days to orbit Earth.
+TEACH sky IS The sky is the space above the earth, which looks blue in daylight.
+TEACH ocean IS An ocean is a very large body of salt water. The Pacific is the largest.
+TEACH mountain IS A mountain is a large, high landform rising above the land around it.
+TEACH gravity IS Gravity is the force that pulls objects with mass toward each other. On Earth it gives weight.
+TEACH atom IS An atom is the smallest unit of an element that keeps its chemical properties.
+TEACH electricity IS Electricity is the flow of electric charge, used to power devices.
+TEACH energy IS Energy is the ability to do work. It can take many forms, such as heat, light or motion.
+TEACH light IS Light is electromagnetic radiation that the human eye can see.
+TEACH computer IS A computer is a machine that follows instructions to process data.
+TEACH internet IS The internet is a global network of computers that exchange data.
+TEACH resistor IS A resistor limits the flow of electric current. Its resistance is measured in ohms.
+TEACH capacitor IS A capacitor stores electric charge between two conductors.
+TEACH transistor IS A transistor is a semiconductor device that switches or amplifies electrical signals.
+TEACH battery IS A battery stores chemical energy and converts it to electrical energy.
+TEACH led IS An LED is a light-emitting diode that lights up when current flows through it.
+TEACH robot IS A robot is a machine that can carry out tasks automatically, often guided by a computer.
+TEACH sensor IS A sensor measures a physical quantity, such as temperature or light, and reports it as a signal.
+TEACH motor IS A motor converts electrical energy into motion.
+TEACH arduino IS Arduino is an open-source platform for building electronics projects with simple programs.
+TEACH microcontroller IS A microcontroller is a small computer on one chip, with a processor, memory and input and output pins.
+TEACH esp32 IS The ESP32 is a low-cost microcontroller with WiFi and Bluetooth, made by Espressif.
+TEACH london IS London is the capital city of England and the United Kingdom.
+TEACH paris IS Paris is the capital city of France.
+TEACH tokyo IS Tokyo is the capital city of Japan.
+TEACH new york IS New York City is the largest city in the United States.
+TEACH europe IS Europe is a continent of about 45 countries, west of Asia.
+TEACH asia IS Asia is the largest continent, home to more than half the world's people.
+TEACH africa IS Africa is the second largest continent, with more than 50 countries.
+TEACH america IS The Americas are the continents of North and South America.
+TEACH pacific ocean IS The Pacific Ocean is the largest and deepest ocean on Earth.
+TEACH roman empire IS The Roman Empire was an ancient state centred on Rome, which at its height ruled the Mediterranean.
+TEACH world war two IS World War Two lasted from 1939 to 1945 and involved most of the world's nations.
+TEACH moon landing IS In 1969, Apollo 11 landed the first humans on the moon.
+TEACH printing press IS The printing press, invented by Gutenberg around 1440, made books much cheaper to produce.
+TEACH shakespeare IS William Shakespeare was an English playwright and poet who wrote Hamlet and Macbeth.
+TEACH help IS Commands: TEACH key IS response | FORGET key | LIST | HELP

@@ -1,0 +1,3385 @@
+c0	6
+c1	5
+c10	1
+c100	1
+c1000	1
+c1001	1
+c1002	1
+c1003	1
+c1004	1
+c1005	2
+c1006	2
+c1007	1
+c1008	1
+c1009	1
+c101	1
+c1010	3
+c1011	3
+c1012	2
+c1013	1
+c1014	1
+c1015	1
+c1016	1
+c1017	1
+c1018	1
+c1019	1
+c102	1
+c1020	1
+c1021	1
+c1022	1
+c1023	1
+c1024	1
+c1025	1
+c1026	1
+c1027	1
+c1028	1
+c1029	1
+c103	1
+c1030	1
+c1031	1
+c1032	1
+c1033	1
+c1034	1
+c1035	1
+c1036	1
+c1037	1
+c1038	1
+c1039	1
+c104	1
+c1040	1
+c1041	1
+c1042	1
+c1043	1
+c1044	1
+c1045	1
+c1046	1
+c1047	1
+c1048	1
+c1049	1
+c105	1
+c1050	1
+c1051	1
+c1052	1
+c1053	1
+c1054	1
+c1055	1
+c1056	1
+c1057	1
+c1058	1
+c1059	1
+c106	1
+c1060	1
+c1061	1
+c1062	1
+c1063	1
+c1064	1
+c1065	1
+c1066	1
+c1067	1
+c1068	1
+c1069	1
+c107	1
+c1070	2
+c1071	1
+c1072	1
+c1073	1
+c1074	1
+c1075	1
+c1076	1
+c1077	1
+c1078	1
+c1079	1
+c108	1
+c1080	1
+c1081	1
+c1082	1
+c1083	1
+c1084	1
+c1085	1
+c1086	1
+c1087	1
+c1088	1
+c1089	1
+c109	1
+c1090	1
+c1091	1
+c1092	1
+c1093	1
+c1094	1
+c1095	1
+c1096	3
+c1097	1
+c1098	1
+c1099	1
+c11	1
+c110	1
+c1100	1
+c1101	1
+c1102	1
+c1103	1
+c1104	1
+c1105	1
+c1106	1
+c1107	1
+c1108	1
+c1109	1
+c111	1
+c1110	1
+c1111	1
+c1112	1
+c1113	1
+c1114	2
+c1115	1
+c1116	1
+c1117	1
+c1118	1
+c1119	1
+c112	1
+c1120	1
+c1121	1
+c1122	1
+c1123	1
+c1124	1
+c1125	1
+c1126	2
+c1127	0
+c113	1
+c114	1
+c115	1
+c116	1
+c117	1
+c118	1
+c119	1
+c12	1
+c120	1
+c121	1
+c122	1
+c123	1
+c124	1
+c125	1
+c126	1
+c127	1
+c128	1
+c129	1
+c13	1
+c130	1
+c131	1
+c132	1
+c133	1
+c134	1
+c135	1
+c136	1
+c137	1
+c138	1
+c139	1
+c14	1
+c140	1
+c141	1
+c142	1
+c143	1
+c144	1
+c145	1
+c146	1
+c147	1
+c148	1
+c149	1
+c15	1
+c150	1
+c151	1
+c152	1
+c153	1
+c154	1
+c155	1
+c156	1
+c157	1
+c158	1
+c159	1
+c16	1
+c160	1
+c161	1
+c162	1
+c163	1
+c164	1
+c165	1
+c166	1
+c167	1
+c168	1
+c169	1
+c17	1
+c170	1
+c171	1
+c172	1
+c173	1
+c174	1
+c175	1
+c176	1
+c177	1
+c178	1
+c179	1
+c18	1
+c180	1
+c181	1
+c182	1
+c183	1
+c184	1
+c185	1
+c186	1
+c187	1
+c188	1
+c189	1
+c19	1
+c190	1
+c191	1
+c192	1
+c193	1
+c194	1
+c195	1
+c196	1
+c197	1
+c198	1
+c199	1
+c2	2
+c20	1
+c200	1
+c201	1
+c202	1
+c203	1
+c204	1
+c205	1
+c206	1
+c207	1
+c208	1
+c209	1
+c21	1
+c210	1
+c211	1
+c212	1
+c213	1
+c214	1
+c215	1
+c216	1
+c217	1
+c218	1
+c219	1
+c22	1
+c220	1
+c221	1
+c222	1
+c223	1
+c224	1
+c225	1
+c226	1
+c227	1
+c228	1
+c229	1
+c23	1
+c230	1
+c231	1
+c232	1
+c233	1
+c234	1
+c235	1
+c236	1
+c237	1
+c238	1
+c239	1
+c24	1
+c240	1
+c241	1
+c242	1
+c243	1
+c244	1
+c245	1
+c246	1
+c247	1
+c248	1
+c249	1
+c25	1
+c250	1
+c251	1
+c252	1
+c253	1
+c254	1
+c255	1
+c256	1
+c257	1
+c258	1
+c259	1
+c26	1
+c260	1
+c261	1
+c262	1
+c263	1
+c264	1
+c265	1
+c266	1
+c267	1
+c268	1
+c269	1
+c27	1
+c270	1
+c271	1
+c272	1
+c273	1
+c274	1
+c275	1
+c276	1
+c277	1
+c278	1
+c279	1
+c28	1
+c280	1
+c281	1
+c282	1
+c283	1
+c284	1
+c285	1
+c286	1
+c287	1
+c288	1
+c289	1
+c29	1
+c290	1
+c291	1
+c292	1
+c293	1
+c294	1
+c295	1
+c296	1
+c297	1
+c298	1
+c299	1
+c3	3
+c30	1
+c300	1
+c301	1
+c302	1
+c303	1
+c304	1
+c305	1
+c306	1
+c307	1
+c308	1
+c309	1
+c31	1
+c310	1
+c311	1
+c312	1
+c313	1
+c314	1
+c315	1
+c316	1
+c317	1
+c318	1
+c319	1
+c32	1
+c320	1
+c321	1
+c322	1
+c323	1
+c324	1
+c325	1
+c326	1
+c327	1
+c328	1
+c329	1
+c33	1
+c330	1
+c331	1
+c332	1
+c333	1
+c334	1
+c335	1
+c336	1
+c337	1
+c338	1
+c339	1
+c34	1
+c340	1
+c341	1
+c342	1
+c343	1
+c344	1
+c345	1
+c346	1
+c347	1
+c348	1
+c349	1
+c35	1
+c350	1
+c351	1
+c352	1
+c353	1
+c354	1
+c355	1
+c356	1
+c357	1
+c358	1
+c359	1
+c36	1
+c360	1
+c361	1
+c362	1
+c363	1
+c364	1
+c365	1
+c366	1
+c367	1
+c368	1
+c369	1
+c37	1
+c370	1
+c371	1
+c372	1
+c373	1
+c374	1
+c375	1
+c376	1
+c377	1
+c378	1
+c379	1
+c38	1
+c380	1
+c381	1
+c382	1
+c383	1
+c384	1
+c385	1
+c386	1
+c387	1
+c388	1
+c389	1
+c39	1
+c390	1
+c391	1
+c392	1
+c393	1
+c394	1
+c395	1
+c396	1
+c397	1
+c398	1
+c399	1
+c4	5
+c40	1
+c400	1
+c401	1
+c402	1
+c403	1
+c404	1
+c405	1
+c406	1
+c407	1
+c408	1
+c409	1
+c41	1
+c410	1
+c411	1
+c412	1
+c413	1
+c414	1
+c415	1
+c416	1
+c417	1
+c418	1
+c419	1
+c42	1
+c420	1
+c421	1
+c422	1
+c423	1
+c424	1
+c425	1
+c426	1
+c427	1
+c428	1
+c429	1
+c43	1
+c430	1
+c431	1
+c432	1
+c433	1
+c434	1
+c435	1
+c436	1
+c437	1
+c438	1
+c439	1
+c44	1
+c440	1
+c441	1
+c442	1
+c443	1
+c444	1
+c445	1
+c446	1
+c447	1
+c448	1
+c449	1
+c45	1
+c450	1
+c451	1
+c452	1
+c453	1
+c454	1
+c455	1
+c456	1
+c457	1
+c458	1
+c459	1
+c46	1
+c460	1
+c461	1
+c462	1
+c463	1
+c464	1
+c465	1
+c466	1
+c467	1
+c468	1
+c469	1
+c47	1
+c470	1
+c471	1
+c472	1
+c473	1
+c474	1
+c475	1
+c476	1
+c477	1
+c478	1
+c479	1
+c48	1
+c480	1
+c481	1
+c482	1
+c483	1
+c484	1
+c485	1
+c486	1
+c487	1
+c488	1
+c489	1
+c49	1
+c490	1
+c491	1
+c492	1
+c493	1
+c494	1
+c495	1
+c496	1
+c497	1
+c498	1
+c499	1
+c5	1
+c50	1
+c500	1
+c501	1
+c502	1
+c503	1
+c504	1
+c505	1
+c506	1
+c507	1
+c508	1
+c509	1
+c51	1
+c510	1
+c511	1
+c512	1
+c513	1
+c514	1
+c515	1
+c516	1
+c517	1
+c518	1
+c519	1
+c52	1
+c520	1
+c521	1
+c522	1
+c523	1
+c524	1
+c525	1
+c526	1
+c527	1
+c528	1
+c529	1
+c53	1
+c530	1
+c531	1
+c532	1
+c533	1
+c534	1
+c535	1
+c536	1
+c537	1
+c538	1
+c539	1
+c54	1
+c540	1
+c541	1
+c542	1
+c543	1
+c544	1
+c545	1
+c546	1
+c547	1
+c548	1
+c549	1
+c55	1
+c550	1
+c551	1
+c552	1
+c553	1
+c554	1
+c555	1
+c556	1
+c557	1
+c558	1
+c559	1
+c56	1
+c560	1
+c561	1
+c562	1
+c563	1
+c564	1
+c565	1
+c566	1
+c567	1
+c568	1
+c569	1
+c57	1
+c570	1
+c571	1
+c572	1
+c573	1
+c574	1
+c575	1
+c576	1
+c577	1
+c578	1
+c579	1
+c58	1
+c580	1
+c581	1
+c582	1
+c583	1
+c584	1
+c585	1
+c586	1
+c587	1
+c588	1
+c589	1
+c59	1
+c590	1
+c591	1
+c592	1
+c593	1
+c594	1
+c595	1
+c596	1
+c597	1
+c598	1
+c599	1
+c6	1
+c60	1
+c600	1
+c601	1
+c602	1
+c603	1
+c604	1
+c605	1
+c606	1
+c607	1
+c608	1
+c609	1
+c61	1
+c610	1
+c611	1
+c612	1
+c613	1
+c614	1
+c615	1
+c616	1
+c617	1
+c618	1
+c619	1
+c62	1
+c620	1
+c621	1
+c622	1
+c623	1
+c624	1
+c625	1
+c626	1
+c627	1
+c628	1
+c629	1
+c63	1
+c630	1
+c631	1
+c632	1
+c633	1
+c634	1
+c635	1
+c636	1
+c637	1
+c638	1
+c639	1
+c64	1
+c640	1
+c641	1
+c642	1
+c643	1
+c644	1
+c645	1
+c646	1
+c647	1
+c648	1
+c649	1
+c65	1
+c650	1
+c651	1
+c652	1
+c653	1
+c654	1
+c655	1
+c656	1
+c657	1
+c658	1
+c659	1
+c66	1
+c660	1
+c661	1
+c662	1
+c663	1
+c664	1
+c665	1
+c666	1
+c667	1
+c668	1
+c669	1
+c67	1
+c670	1
+c671	1
+c672	1
+c673	1
+c674	1
+c675	1
+c676	1
+c677	1
+c678	1
+c679	1
+c68	1
+c680	1
+c681	1
+c682	1
+c683	1
+c684	1
+c685	1
+c686	1
+c687	1
+c688	1
+c689	1
+c69	1
+c690	1
+c691	1
+c692	1
+c693	1
+c694	1
+c695	1
+c696	1
+c697	1
+c698	1
+c699	1
+c7	1
+c70	1
+c700	1
+c701	1
+c702	1
+c703	1
+c704	1
+c705	1
+c706	1
+c707	1
+c708	1
+c709	1
+c71	1
+c710	1
+c711	1
+c712	1
+c713	1
+c714	1
+c715	1
+c716	1
+c717	1
+c718	1
+c719	1
+c72	1
+c720	1
+c721	1
+c722	1
+c723	1
+c724	1
+c725	1
+c726	1
+c727	1
+c728	1
+c729	1
+c73	1
+c730	1
+c731	1
+c732	1
+c733	1
+c734	1
+c735	1
+c736	1
+c737	1
+c738	1
+c739	1
+c74	1
+c740	1
+c741	1
+c742	1
+c743	1
+c744	1
+c745	1
+c746	1
+c747	1
+c748	1
+c749	1
+c75	1
+c750	1
+c751	1
+c752	1
+c753	1
+c754	1
+c755	1
+c756	1
+c757	1
+c758	1
+c759	1
+c76	1
+c760	1
+c761	1
+c762	1
+c763	1
+c764	1
+c765	1
+c766	1
+c767	1
+c768	1
+c769	1
+c77	1
+c770	1
+c771	1
+c772	1
+c773	1
+c774	1
+c775	1
+c776	1
+c777	1
+c778	1
+c779	1
+c78	1
+c780	1
+c781	1
+c782	1
+c783	1
+c784	1
+c785	1
+c786	1
+c787	1
+c788	1
+c789	1
+c79	1
+c790	1
+c791	1
+c792	1
+c793	1
+c794	1
+c795	1
+c796	1
+c797	1
+c798	1
+c799	1
+c8	1
+c80	1
+c800	1
+c801	1
+c802	1
+c803	1
+c804	1
+c805	1
+c806	1
+c807	1
+c808	1
+c809	1
+c81	1
+c810	1
+c811	1
+c812	1
+c813	1
+c814	1
+c815	1
+c816	1
+c817	1
+c818	1
+c819	1
+c82	1
+c820	1
+c821	1
+c822	1
+c823	1
+c824	1
+c825	1
+c826	1
+c827	1
+c828	1
+c829	1
+c83	1
+c830	1
+c831	1
+c832	1
+c833	1
+c834	1
+c835	1
+c836	1
+c837	1
+c838	1
+c839	1
+c84	1
+c840	1
+c841	1
+c842	1
+c843	1
+c844	1
+c845	1
+c846	1
+c847	1
+c848	1
+c849	1
+c85	1
+c850	1
+c851	1
+c852	1
+c853	1
+c854	1
+c855	1
+c856	1
+c857	1
+c858	1
+c859	1
+c86	1
+c860	1
+c861	1
+c862	1
+c863	1
+c864	1
+c865	1
+c866	1
+c867	1
+c868	1
+c869	1
+c87	1
+c870	1
+c871	1
+c872	1
+c873	1
+c874	1
+c875	1
+c876	1
+c877	1
+c878	1
+c879	1
+c88	1
+c880	1
+c881	1
+c882	1
+c883	1
+c884	1
+c885	1
+c886	1
+c887	1
+c888	1
+c889	1
+c89	1
+c890	1
+c891	1
+c892	1
+c893	1
+c894	1
+c895	1
+c896	1
+c897	1
+c898	1
+c899	1
+c9	2
+c90	1
+c900	1
+c901	1
+c902	1
+c903	1
+c904	1
+c905	1
+c906	1
+c907	1
+c908	1
+c909	1
+c91	1
+c910	1
+c911	1
+c912	1
+c913	1
+c914	1
+c915	1
+c916	1
+c917	1
+c918	1
+c919	1
+c92	1
+c920	1
+c921	1
+c922	1
+c923	1
+c924	1
+c925	1
+c926	1
+c927	1
+c928	1
+c929	1
+c93	1
+c930	1
+c931	1
+c932	1
+c933	1
+c934	1
+c935	1
+c936	1
+c937	1
+c938	1
+c939	1
+c94	1
+c940	1
+c941	1
+c942	1
+c943	1
+c944	1
+c945	1
+c946	1
+c947	1
+c948	1
+c949	1
+c95	1
+c950	1
+c951	1
+c952	1
+c953	1
+c954	1
+c955	1
+c956	1
+c957	1
+c958	1
+c959	1
+c96	1
+c960	1
+c961	1
+c962	1
+c963	1
+c964	1
+c965	1
+c966	1
+c967	1
+c968	1
+c969	1
+c97	1
+c970	1
+c971	1
+c972	1
+c973	1
+c974	1
+c975	1
+c976	1
+c977	1
+c978	1
+c979	1
+c98	1
+c980	1
+c981	1
+c982	1
+c983	1
+c984	1
+c985	1
+c986	1
+c987	1
+c988	1
+c989	1
+c99	1
+c990	1
+c991	1
+c992	1
+c993	1
+c994	1
+c995	1
+c996	1
+c997	1
+c998	1
+c999	1
+count	1128
+k0	hello
+k1	who are you
+k10	topic6
+k100	topic96
+k1000	good morning
+k1001	good afternoon
+k1002	good evening
+k1003	good night
+k1004	goodbye
+k1005	thank you
+k1006	thanks
+k1007	please
+k1008	sorry
+k1009	excuse me
+k101	topic97
+k1010	how are you
+k1011	my name is
+k1012	what is your name
+k1013	nice to meet you
+k1014	english
+k1015	grammar
+k1016	noun
+k1017	verb
+k1018	adjective
+k1019	adverb
+k102	topic98
+k1020	pronoun
+k1021	sentence
+k1022	synonym
+k1023	antonym
+k1024	plural
+k1025	past tense
+k1026	present tense
+k1027	alphabet
+k1028	vowel
+k1029	spelling
+k103	topic99
+k1030	one
+k1031	two
+k1032	three
+k1033	four
+k1034	five
+k1035	ten
+k1036	hundred
+k1037	thousand
+k1038	add
+k1039	subtract
+k104	topic100
+k1040	multiply
+k1041	divide
+k1042	pi
+k1043	red
+k1044	blue
+k1045	green
+k1046	yellow
+k1047	black
+k1048	white
+k1049	monday
+k105	topic101
+k1050	friday
+k1051	saturday
+k1052	sunday
+k1053	today
+k1054	tomorrow
+k1055	yesterday
+k1056	morning
+k1057	evening
+k1058	weather
+k1059	rain
+k106	topic102
+k1060	snow
+k1061	wind
+k1062	sunshine
+k1063	water
+k1064	food
+k1065	bread
+k1066	milk
+k1067	coffee
+k1068	tea
+k1069	apple
+k107	topic103
+k1070	banana
+k1071	cheese
+k1072	rice
+k1073	dog
+k1074	cat
+k1075	bird
+k1076	fish
+k1077	horse
+k1078	cow
+k1079	mother
+k108	topic104
+k1080	father
+k1081	sister
+k1082	brother
+k1083	family
+k1084	house
+k1085	school
+k1086	city
+k1087	country
+k1088	head
+k1089	hand
+k109	topic105
+k1090	heart
+k1091	earth
+k1092	moon
+k1093	sky
+k1094	ocean
+k1095	mountain
+k1096	gravity
+k1097	atom
+k1098	electricity
+k1099	energy
+k11	topic7
+k110	topic106
+k1100	light
+k1101	computer
+k1102	internet
+k1103	resistor
+k1104	capacitor
+k1105	transistor
+k1106	battery
+k1107	led
+k1108	sensor
+k1109	motor
+k111	topic107
+k1110	arduino
+k1111	microcontroller
+k1112	esp32
+k1113	london
+k1114	paris
+k1115	tokyo
+k1116	new york
+k1117	europe
+k1118	asia
+k1119	africa
+k112	topic108
+k1120	america
+k1121	pacific ocean
+k1122	roman empire
+k1123	world war two
+k1124	moon landing
+k1125	printing press
+k1126	shakespeare
+k1127	robot
+k113	topic109
+k114	topic110
+k115	topic111
+k116	topic112
+k117	topic113
+k118	topic114
+k119	topic115
+k12	topic8
+k120	topic116
+k121	topic117
+k122	topic118
+k123	topic119
+k124	topic120
+k125	topic121
+k126	topic122
+k127	topic123
+k128	topic124
+k129	topic125
+k13	topic9
+k130	topic126
+k131	topic127
+k132	topic128
+k133	topic129
+k134	topic130
+k135	topic131
+k136	topic132
+k137	topic133
+k138	topic134
+k139	topic135
+k14	topic10
+k140	topic136
+k141	topic137
+k142	topic138
+k143	topic139
+k144	topic140
+k145	topic141
+k146	topic142
+k147	topic143
+k148	topic144
+k149	topic145
+k15	topic11
+k150	topic146
+k151	topic147
+k152	topic148
+k153	topic149
+k154	topic150
+k155	topic151
+k156	topic152
+k157	topic153
+k158	topic154
+k159	topic155
+k16	topic12
+k160	topic156
+k161	topic157
+k162	topic158
+k163	topic159
+k164	topic160
+k165	topic161
+k166	topic162
+k167	topic163
+k168	topic164
+k169	topic165
+k17	topic13
+k170	topic166
+k171	topic167
+k172	topic168
+k173	topic169
+k174	topic170
+k175	topic171
+k176	topic172
+k177	topic173
+k178	topic174
+k179	topic175
+k18	topic14
+k180	topic176
+k181	topic177
+k182	topic178
+k183	topic179
+k184	topic180
+k185	topic181
+k186	topic182
+k187	topic183
+k188	topic184
+k189	topic185
+k19	topic15
+k190	topic186
+k191	topic187
+k192	topic188
+k193	topic189
+k194	topic190
+k195	topic191
+k196	topic192
+k197	topic193
+k198	topic194
+k199	topic195
+k2	help
+k20	topic16
+k200	topic196
+k201	topic197
+k202	topic198
+k203	topic199
+k204	topic200
+k205	topic201
+k206	topic202
+k207	topic203
+k208	topic204
+k209	topic205
+k21	topic17
+k210	topic206
+k211	topic207
+k212	topic208
+k213	topic209
+k214	topic210
+k215	topic211
+k216	topic212
+k217	topic213
+k218	topic214
+k219	topic215
+k22	topic18
+k220	topic216
+k221	topic217
+k222	topic218
+k223	topic219
+k224	topic220
+k225	topic221
+k226	topic222
+k227	topic223
+k228	topic224
+k229	topic225
+k23	topic19
+k230	topic226
+k231	topic227
+k232	topic228
+k233	topic229
+k234	topic230
+k235	topic231
+k236	topic232
+k237	topic233
+k238	topic234
+k239	topic235
+k24	topic20
+k240	topic236
+k241	topic237
+k242	topic238
+k243	topic239
+k244	topic240
+k245	topic241
+k246	topic242
+k247	topic243
+k248	topic244
+k249	topic245
+k25	topic21
+k250	topic246
+k251	topic247
+k252	topic248
+k253	topic249
+k254	topic250
+k255	topic251
+k256	topic252
+k257	topic253
+k258	topic254
+k259	topic255
+k26	topic22
+k260	topic256
+k261	topic257
+k262	topic258
+k263	topic259
+k264	topic260
+k265	topic261
+k266	topic262
+k267	topic263
+k268	topic264
+k269	topic265
+k27	topic23
+k270	topic266
+k271	topic267
+k272	topic268
+k273	topic269
+k274	topic270
+k275	topic271
+k276	topic272
+k277	topic273
+k278	topic274
+k279	topic275
+k28	topic24
+k280	topic276
+k281	topic277
+k282	topic278
+k283	topic279
+k284	topic280
+k285	topic281
+k286	topic282
+k287	topic283
+k288	topic284
+k289	topic285
+k29	topic25
+k290	topic286
+k291	topic287
+k292	topic288
+k293	topic289
+k294	topic290
+k295	topic291
+k296	topic292
+k297	topic293
+k298	topic294
+k299	topic295
+k3	status
+k30	topic26
+k300	topic296
+k301	topic297
+k302	topic298
+k303	topic299
+k304	topic300
+k305	topic301
+k306	topic302
+k307	topic303
+k308	topic304
+k309	topic305
+k31	topic27
+k310	topic306
+k311	topic307
+k312	topic308
+k313	topic309
+k314	topic310
+k315	topic311
+k316	topic312
+k317	topic313
+k318	topic314
+k319	topic315
+k32	topic28
+k320	topic316
+k321	topic317
+k322	topic318
+k323	topic319
+k324	topic320
+k325	topic321
+k326	topic322
+k327	topic323
+k328	topic324
+k329	topic325
+k33	topic29
+k330	topic326
+k331	topic327
+k332	topic328
+k333	topic329
+k334	topic330
+k335	topic331
+k336	topic332
+k337	topic333
+k338	topic334
+k339	topic335
+k34	topic30
+k340	topic336
+k341	topic337
+k342	topic338
+k343	topic339
+k344	topic340
+k345	topic341
+k346	topic342
+k347	topic343
+k348	topic344
+k349	topic345
+k35	topic31
+k350	topic346
+k351	topic347
+k352	topic348
+k353	topic349
+k354	topic350
+k355	topic351
+k356	topic352
+k357	topic353
+k358	topic354
+k359	topic355
+k36	topic32
+k360	topic356
+k361	topic357
+k362	topic358
+k363	topic359
+k364	topic360
+k365	topic361
+k366	topic362
+k367	topic363
+k368	topic364
+k369	topic365
+k37	topic33
+k370	topic366
+k371	topic367
+k372	topic368
+k373	topic369
+k374	topic370
+k375	topic371
+k376	topic372
+k377	topic373
+k378	topic374
+k379	topic375
+k38	topic34
+k380	topic376
+k381	topic377
+k382	topic378
+k383	topic379
+k384	topic380
+k385	topic381
+k386	topic382
+k387	topic383
+k388	topic384
+k389	topic385
+k39	topic35
+k390	topic386
+k391	topic387
+k392	topic388
+k393	topic389
+k394	topic390
+k395	topic391
+k396	topic392
+k397	topic393
+k398	topic394
+k399	topic395
+k4	kite
+k40	topic36
+k400	topic396
+k401	topic397
+k402	topic398
+k403	topic399
+k404	topic400
+k405	topic401
+k406	topic402
+k407	topic403
+k408	topic404
+k409	topic405
+k41	topic37
+k410	topic406
+k411	topic407
+k412	topic408
+k413	topic409
+k414	topic410
+k415	topic411
+k416	topic412
+k417	topic413
+k418	topic414
+k419	topic415
+k42	topic38
+k420	topic416
+k421	topic417
+k422	topic418
+k423	topic419
+k424	topic420
+k425	topic421
+k426	topic422
+k427	topic423
+k428	topic424
+k429	topic425
+k43	topic39
+k430	topic426
+k431	topic427
+k432	topic428
+k433	topic429
+k434	topic430
+k435	topic431
+k436	topic432
+k437	topic433
+k438	topic434
+k439	topic435
+k44	topic40
+k440	topic436
+k441	topic437
+k442	topic438
+k443	topic439
+k444	topic440
+k445	topic441
+k446	topic442
+k447	topic443
+k448	topic444
+k449	topic445
+k45	topic41
+k450	topic446
+k451	topic447
+k452	topic448
+k453	topic449
+k454	topic450
+k455	topic451
+k456	topic452
+k457	topic453
+k458	topic454
+k459	topic455
+k46	topic42
+k460	topic456
+k461	topic457
+k462	topic458
+k463	topic459
+k464	topic460
+k465	topic461
+k466	topic462
+k467	topic463
+k468	topic464
+k469	topic465
+k47	topic43
+k470	topic466
+k471	topic467
+k472	topic468
+k473	topic469
+k474	topic470
+k475	topic471
+k476	topic472
+k477	topic473
+k478	topic474
+k479	topic475
+k48	topic44
+k480	topic476
+k481	topic477
+k482	topic478
+k483	topic479
+k484	topic480
+k485	topic481
+k486	topic482
+k487	topic483
+k488	topic484
+k489	topic485
+k49	topic45
+k490	topic486
+k491	topic487
+k492	topic488
+k493	topic489
+k494	topic490
+k495	topic491
+k496	topic492
+k497	topic493
+k498	topic494
+k499	topic495
+k5	topic1
+k50	topic46
+k500	topic496
+k501	topic497
+k502	topic498
+k503	topic499
+k504	topic500
+k505	topic501
+k506	topic502
+k507	topic503
+k508	topic504
+k509	topic505
+k51	topic47
+k510	topic506
+k511	topic507
+k512	topic508
+k513	topic509
+k514	topic510
+k515	topic511
+k516	topic512
+k517	topic513
+k518	topic514
+k519	topic515
+k52	topic48
+k520	topic516
+k521	topic517
+k522	topic518
+k523	topic519
+k524	topic520
+k525	topic521
+k526	topic522
+k527	topic523
+k528	topic524
+k529	topic525
+k53	topic49
+k530	topic526
+k531	topic527
+k532	topic528
+k533	topic529
+k534	topic530
+k535	topic531
+k536	topic532
+k537	topic533
+k538	topic534
+k539	topic535
+k54	topic50
+k540	topic536
+k541	topic537
+k542	topic538
+k543	topic539
+k544	topic540
+k545	topic541
+k546	topic542
+k547	topic543
+k548	topic544
+k549	topic545
+k55	topic51
+k550	topic546
+k551	topic547
+k552	topic548
+k553	topic549
+k554	topic550
+k555	topic551
+k556	topic552
+k557	topic553
+k558	topic554
+k559	topic555
+k56	topic52
+k560	topic556
+k561	topic557
+k562	topic558
+k563	topic559
+k564	topic560
+k565	topic561
+k566	topic562
+k567	topic563
+k568	topic564
+k569	topic565
+k57	topic53
+k570	topic566
+k571	topic567
+k572	topic568
+k573	topic569
+k574	topic570
+k575	topic571
+k576	topic572
+k577	topic573
+k578	topic574
+k579	topic575
+k58	topic54
+k580	topic576
+k581	topic577
+k582	topic578
+k583	topic579
+k584	topic580
+k585	topic581
+k586	topic582
+k587	topic583
+k588	topic584
+k589	topic585
+k59	topic55
+k590	topic586
+k591	topic587
+k592	topic588
+k593	topic589
+k594	topic590
+k595	topic591
+k596	topic592
+k597	topic593
+k598	topic594
+k599	topic595
+k6	topic2
+k60	topic56
+k600	topic596
+k601	topic597
+k602	topic598
+k603	topic599
+k604	topic600
+k605	topic601
+k606	topic602
+k607	topic603
+k608	topic604
+k609	topic605
+k61	topic57
+k610	topic606
+k611	topic607
+k612	topic608
+k613	topic609
+k614	topic610
+k615	topic611
+k616	topic612
+k617	topic613
+k618	topic614
+k619	topic615
+k62	topic58
+k620	topic616
+k621	topic617
+k622	topic618
+k623	topic619
+k624	topic620
+k625	topic621
+k626	topic622
+k627	topic623
+k628	topic624
+k629	topic625
+k63	topic59
+k630	topic626
+k631	topic627
+k632	topic628
+k633	topic629
+k634	topic630
+k635	topic631
+k636	topic632
+k637	topic633
+k638	topic634
+k639	topic635
+k64	topic60
+k640	topic636
+k641	topic637
+k642	topic638
+k643	topic639
+k644	topic640
+k645	topic641
+k646	topic642
+k647	topic643
+k648	topic644
+k649	topic645
+k65	topic61
+k650	topic646
+k651	topic647
+k652	topic648
+k653	topic649
+k654	topic650
+k655	topic651
+k656	topic652
+k657	topic653
+k658	topic654
+k659	topic655
+k66	topic62
+k660	topic656
+k661	topic657
+k662	topic658
+k663	topic659
+k664	topic660
+k665	topic661
+k666	topic662
+k667	topic663
+k668	topic664
+k669	topic665
+k67	topic63
+k670	topic666
+k671	topic667
+k672	topic668
+k673	topic669
+k674	topic670
+k675	topic671
+k676	topic672
+k677	topic673
+k678	topic674
+k679	topic675
+k68	topic64
+k680	topic676
+k681	topic677
+k682	topic678
+k683	topic679
+k684	topic680
+k685	topic681
+k686	topic682
+k687	topic683
+k688	topic684
+k689	topic685
+k69	topic65
+k690	topic686
+k691	topic687
+k692	topic688
+k693	topic689
+k694	topic690
+k695	topic691
+k696	topic692
+k697	topic693
+k698	topic694
+k699	topic695
+k7	topic3
+k70	topic66
+k700	topic696
+k701	topic697
+k702	topic698
+k703	topic699
+k704	topic700
+k705	topic701
+k706	topic702
+k707	topic703
+k708	topic704
+k709	topic705
+k71	topic67
+k710	topic706
+k711	topic707
+k712	topic708
+k713	topic709
+k714	topic710
+k715	topic711
+k716	topic712
+k717	topic713
+k718	topic714
+k719	topic715
+k72	topic68
+k720	topic716
+k721	topic717
+k722	topic718
+k723	topic719
+k724	topic720
+k725	topic721
+k726	topic722
+k727	topic723
+k728	topic724
+k729	topic725
+k73	topic69
+k730	topic726
+k731	topic727
+k732	topic728
+k733	topic729
+k734	topic730
+k735	topic731
+k736	topic732
+k737	topic733
+k738	topic734
+k739	topic735
+k74	topic70
+k740	topic736
+k741	topic737
+k742	topic738
+k743	topic739
+k744	topic740
+k745	topic741
+k746	topic742
+k747	topic743
+k748	topic744
+k749	topic745
+k75	topic71
+k750	topic746
+k751	topic747
+k752	topic748
+k753	topic749
+k754	topic750
+k755	topic751
+k756	topic752
+k757	topic753
+k758	topic754
+k759	topic755
+k76	topic72
+k760	topic756
+k761	topic757
+k762	topic758
+k763	topic759
+k764	topic760
+k765	topic761
+k766	topic762
+k767	topic763
+k768	topic764
+k769	topic765
+k77	topic73
+k770	topic766
+k771	topic767
+k772	topic768
+k773	topic769
+k774	topic770
+k775	topic771
+k776	topic772
+k777	topic773
+k778	topic774
+k779	topic775
+k78	topic74
+k780	topic776
+k781	topic777
+k782	topic778
+k783	topic779
+k784	topic780
+k785	topic781
+k786	topic782
+k787	topic783
+k788	topic784
+k789	topic785
+k79	topic75
+k790	topic786
+k791	topic787
+k792	topic788
+k793	topic789
+k794	topic790
+k795	topic791
+k796	topic792
+k797	topic793
+k798	topic794
+k799	topic795
+k8	topic4
+k80	topic76
+k800	topic796
+k801	topic797
+k802	topic798
+k803	topic799
+k804	topic800
+k805	topic801
+k806	topic802
+k807	topic803
+k808	topic804
+k809	topic805
+k81	topic77
+k810	topic806
+k811	topic807
+k812	topic808
+k813	topic809
+k814	topic810
+k815	topic811
+k816	topic812
+k817	topic813
+k818	topic814
+k819	topic815
+k82	topic78
+k820	topic816
+k821	topic817
+k822	topic818
+k823	topic819
+k824	topic820
+k825	topic821
+k826	topic822
+k827	topic823
+k828	topic824
+k829	topic825
+k83	topic79
+k830	topic826
+k831	topic827
+k832	topic828
+k833	topic829
+k834	topic830
+k835	topic831
+k836	topic832
+k837	topic833
+k838	topic834
+k839	topic835
+k84	topic80
+k840	topic836
+k841	topic837
+k842	topic838
+k843	topic839
+k844	topic840
+k845	topic841
+k846	topic842
+k847	topic843
+k848	topic844
+k849	topic845
+k85	topic81
+k850	topic846
+k851	topic847
+k852	topic848
+k853	topic849
+k854	topic850
+k855	topic851
+k856	topic852
+k857	topic853
+k858	topic854
+k859	topic855
+k86	topic82
+k860	topic856
+k861	topic857
+k862	topic858
+k863	topic859
+k864	topic860
+k865	topic861
+k866	topic862
+k867	topic863
+k868	topic864
+k869	topic865
+k87	topic83
+k870	topic866
+k871	topic867
+k872	topic868
+k873	topic869
+k874	topic870
+k875	topic871
+k876	topic872
+k877	topic873
+k878	topic874
+k879	topic875
+k88	topic84
+k880	topic876
+k881	topic877
+k882	topic878
+k883	topic879
+k884	topic880
+k885	topic881
+k886	topic882
+k887	topic883
+k888	topic884
+k889	topic885
+k89	topic85
+k890	topic886
+k891	topic887
+k892	topic888
+k893	topic889
+k894	topic890
+k895	topic891
+k896	topic892
+k897	topic893
+k898	topic894
+k899	topic895
+k9	topic5
+k90	topic86
+k900	topic896
+k901	topic897
+k902	topic898
+k903	topic899
+k904	topic900
+k905	topic901
+k906	topic902
+k907	topic903
+k908	topic904
+k909	topic905
+k91	topic87
+k910	topic906
+k911	topic907
+k912	topic908
+k913	topic909
+k914	topic910
+k915	topic911
+k916	topic912
+k917	topic913
+k918	topic914
+k919	topic915
+k92	topic88
+k920	topic916
+k921	topic917
+k922	topic918
+k923	topic919
+k924	topic920
+k925	topic921
+k926	topic922
+k927	topic923
+k928	topic924
+k929	topic925
+k93	topic89
+k930	topic926
+k931	topic927
+k932	topic928
+k933	topic929
+k934	topic930
+k935	topic931
+k936	topic932
+k937	topic933
+k938	topic934
+k939	topic935
+k94	topic90
+k940	topic936
+k941	topic937
+k942	topic938
+k943	topic939
+k944	topic940
+k945	topic941
+k946	topic942
+k947	topic943
+k948	topic944
+k949	topic945
+k95	topic91
+k950	topic946
+k951	topic947
+k952	topic948
+k953	topic949
+k954	topic950
+k955	topic951
+k956	topic952
+k957	topic953
+k958	topic954
+k959	topic955
+k96	topic92
+k960	topic956
+k961	topic957
+k962	topic958
+k963	topic959
+k964	topic960
+k965	topic961
+k966	topic962
+k967	topic963
+k968	topic964
+k969	topic965
+k97	topic93
+k970	topic966
+k971	topic967
+k972	topic968
+k973	topic969
+k974	topic970
+k975	topic971
+k976	topic972
+k977	topic973
+k978	topic974
+k979	topic975
+k98	topic94
+k980	topic976
+k981	topic977
+k982	topic978
+k983	topic979
+k984	topic980
+k985	topic981
+k986	topic982
+k987	topic983
+k988	topic984
+k989	topic985
+k99	topic95
+k990	topic986
+k991	topic987
+k992	topic988
+k993	topic989
+k994	topic990
+k995	topic991
+k996	topic992
+k997	topic993
+k998	topic994
+k999	topic995
+r0	Greetings. This unit is ready to assist.
+r1	I am Robby. I am a small English assistant running on an ESP32.
+r10	This is reply number 6.
+r100	This is reply number 96.
+r1000	Good morning. I hope your day goes well.
+r1001	Good afternoon. How can I help?
+r1002	Good evening. What would you like to know?
+r1003	Good night. Sleep well.
+r1004	Goodbye. Come back any time.
+r1005	You are welcome.
+r1006	You are welcome.
+r1007	Of course. Please go on.
+r1008	That is all right. No need to apologise.
+r1009	Yes, how can I help?
+r101	This is reply number 97.
+r1010	I am functioning well, thank you for asking.
+r1011	Nice to meet you. I will remember your name for this conversation.
+r1012	I am a small English assistant running on an ESP32.
+r1013	Nice to meet you too.
+r1014	English is a West Germanic language spoken by hundreds of millions of people.
+r1015	Grammar is the set of rules for forming words and sentences.
+r1016	A noun names a person, place, thing or idea, such as dog, London or freedom.
+r1017	A verb describes an action or a state, such as run, think or be.
+r1018	An adjective describes a noun, such as big, red or happy.
+r1019	An adverb describes a verb, adjective or other adverb, often ending in -ly, such as quickly.
+r102	This is reply number 98.
+r1020	A pronoun replaces a noun, such as he, she, it, they or we.
+r1021	A sentence is a group of words with a subject and a verb that expresses a complete thought.
+r1022	A synonym is a word with almost the same meaning as another, such as big and large.
+r1023	An antonym is a word with the opposite meaning, such as hot and cold.
+r1024	A plural means more than one, usually formed by adding s or es, such as cats or boxes.
+r1025	The past tense describes something that already happened, such as walked or ate.
+r1026	The present tense describes something happening now or regularly, such as walk or eat.
+r1027	English uses 26 letters: A to Z.
+r1028	The vowels in English are a, e, i, o and u.
+r1029	Spelling is the correct order of letters in a word. English spelling is often irregular.
+r103	This is reply number 99.
+r1030	One.
+r1031	Two.
+r1032	Three.
+r1033	Four.
+r1034	Five.
+r1035	Ten.
+r1036	One hundred is ten times ten.
+r1037	One thousand is ten times one hundred.
+r1038	To add means to find the sum of numbers, such as 2 plus 3 equals 5.
+r1039	To subtract means to take one number away from another, such as 7 minus 2 equals 5.
+r104	This is reply number 100.
+r1040	To multiply means to add a number to itself a given number of times, such as 3 times 4 equals 12.
+r1041	To divide means to split a number into equal parts, such as 12 divided by 3 equals 4.
+r1042	Pi is about 3.14159, the ratio of a circle's circumference to its diameter.
+r1043	Red is a colour, like a ripe tomato or a fire engine.
+r1044	Blue is a colour, like the clear sky on a sunny day.
+r1045	Green is a colour, like grass and leaves.
+r1046	Yellow is a colour, like a lemon or a banana.
+r1047	Black is the darkest colour, the absence of light.
+r1048	White is the lightest colour, like snow or milk.
+r1049	Monday is the first day of the working week.
+r105	This is reply number 101.
+r1050	Friday is the fifth day of the week, before the weekend.
+r1051	Saturday is the sixth day of the week, part of the weekend.
+r1052	Sunday is the seventh day of the week, the day of rest in many countries.
+r1053	I do not have a calendar, but I can tell you about any day you name.
+r1054	Tomorrow is the day after today.
+r1055	Yesterday is the day before today.
+r1056	Morning is the early part of the day, before noon.
+r1057	Evening is the part of the day after sunset begins.
+r1058	Weather is the short-term condition of the air, such as rain, wind, sun or snow.
+r1059	Rain is water falling from clouds as drops.
+r106	This is reply number 102.
+r1060	Snow is frozen water that falls from clouds as white flakes.
+r1061	Wind is moving air, caused by differences in air pressure.
+r1062	Sunshine is light and warmth from the sun reaching the ground.
+r1063	Water is a clear liquid made of hydrogen and oxygen, with the formula H2O.
+r1064	Food is what people and animals eat to get energy and nutrients.
+r1065	Bread is made from flour, water, yeast, and salt.
+r1066	Milk is a white liquid produced by mammals, such as cows, to feed their young.
+r1067	Coffee is a drink made from roasted and ground coffee beans.
+r1068	Tea is a drink made by steeping dried leaves in hot water.
+r1069	An apple is a round fruit, often red or green, with a crisp white flesh.
+r107	This is reply number 103.
+r1070	A banana is a long curved fruit with yellow skin.
+r1071	Cheese is made from milk that has been curdled and aged.
+r1072	Rice is a grain that is a staple food for much of the world.
+r1073	A dog is a domestic animal, often kept as a pet, descended from wolves.
+r1074	A cat is a small domestic animal, a popular pet that hunts mice.
+r1075	A bird is a warm-blooded animal with feathers and wings, which lays eggs.
+r1076	A fish is a cold-blooded animal that lives in water and breathes through gills.
+r1077	A horse is a large hoofed animal used for riding and carrying loads.
+r1078	A cow is a large farm animal that gives milk.
+r1079	A mother is a female parent.
+r108	This is reply number 104.
+r1080	A father is a male parent.
+r1081	A sister is a female sibling.
+r1082	A brother is a male sibling.
+r1083	A family is a group of related people, such as parents, children and grandparents.
+r1084	A house is a building where people live.
+r1085	A school is a place where children and young people learn.
+r1086	A city is a large, densely populated town.
+r1087	A country is a nation with its own government and borders.
+r1088	The head is the top part of the body, containing the brain.
+r1089	A hand is the part of the arm below the wrist, used for holding and touching.
+r109	This is reply number 105.
+r1090	The heart is an organ that pumps blood around the body.
+r1091	Earth is the third planet from the sun and the only known planet with life.
+r1092	The moon is Earth's natural satellite. It takes about 27 days to orbit Earth.
+r1093	The sky is the space above the earth, which looks blue in daylight.
+r1094	An ocean is a very large body of salt water. The Pacific is the largest.
+r1095	A mountain is a large, high landform rising above the land around it.
+r1096	Gravity is the force that pulls objects with mass toward each other. On Earth it gives weight.
+r1097	An atom is the smallest unit of an element that keeps its chemical properties.
+r1098	Electricity is the flow of electric charge, used to power devices.
+r1099	Energy is the ability to do work. It can take many forms, such as heat, light or motion.
+r11	This is reply number 7.
+r110	This is reply number 106.
+r1100	Light is electromagnetic radiation that the human eye can see.
+r1101	A computer is a machine that follows instructions to process data.
+r1102	The internet is a global network of computers that exchange data.
+r1103	A resistor limits the flow of electric current. Its resistance is measured in ohms.
+r1104	A capacitor stores electric charge between two conductors.
+r1105	A transistor is a semiconductor device that switches or amplifies electrical signals.
+r1106	A battery stores chemical energy and converts it to electrical energy.
+r1107	An LED is a light-emitting diode that lights up when current flows through it.
+r1108	A sensor measures a physical quantity, such as temperature or light, and reports it as a signal.
+r1109	A motor converts electrical energy into motion.
+r111	This is reply number 107.
+r1110	Arduino is an open-source platform for building electronics projects with simple programs.
+r1111	A microcontroller is a small computer on one chip, with a processor, memory and input and output pins.
+r1112	The ESP32 is a low-cost microcontroller with WiFi and Bluetooth, made by Espressif.
+r1113	London is the capital city of England and the United Kingdom.
+r1114	Paris is the capital city of France.
+r1115	Tokyo is the capital city of Japan.
+r1116	New York City is the largest city in the United States.
+r1117	Europe is a continent of about 45 countries, west of Asia.
+r1118	Asia is the largest continent, home to more than half the world's people.
+r1119	Africa is the second largest continent, with more than 50 countries.
+r112	This is reply number 108.
+r1120	The Americas are the continents of North and South America.
+r1121	The Pacific Ocean is the largest and deepest ocean on Earth.
+r1122	The Roman Empire was an ancient state centred on Rome, which at its height ruled the Mediterranean.
+r1123	World War Two lasted from 1939 to 1945 and involved most of the world's nations.
+r1124	In 1969, Apollo 11 landed the first humans on the moon.
+r1125	The printing press, invented by Gutenberg around 1440, made books much cheaper to produce.
+r1126	William Shakespeare was an English playwright and poet who wrote Hamlet and Macbeth.
+r1127	A robot is a machine that can carry out tasks automatically, often guided by a computer.
+r113	This is reply number 109.
+r114	This is reply number 110.
+r115	This is reply number 111.
+r116	This is reply number 112.
+r117	This is reply number 113.
+r118	This is reply number 114.
+r119	This is reply number 115.
+r12	This is reply number 8.
+r120	This is reply number 116.
+r121	This is reply number 117.
+r122	This is reply number 118.
+r123	This is reply number 119.
+r124	This is reply number 120.
+r125	This is reply number 121.
+r126	This is reply number 122.
+r127	This is reply number 123.
+r128	This is reply number 124.
+r129	This is reply number 125.
+r13	This is reply number 9.
+r130	This is reply number 126.
+r131	This is reply number 127.
+r132	This is reply number 128.
+r133	This is reply number 129.
+r134	This is reply number 130.
+r135	This is reply number 131.
+r136	This is reply number 132.
+r137	This is reply number 133.
+r138	This is reply number 134.
+r139	This is reply number 135.
+r14	This is reply number 10.
+r140	This is reply number 136.
+r141	This is reply number 137.
+r142	This is reply number 138.
+r143	This is reply number 139.
+r144	This is reply number 140.
+r145	This is reply number 141.
+r146	This is reply number 142.
+r147	This is reply number 143.
+r148	This is reply number 144.
+r149	This is reply number 145.
+r15	This is reply number 11.
+r150	This is reply number 146.
+r151	This is reply number 147.
+r152	This is reply number 148.
+r153	This is reply number 149.
+r154	This is reply number 150.
+r155	This is reply number 151.
+r156	This is reply number 152.
+r157	This is reply number 153.
+r158	This is reply number 154.
+r159	This is reply number 155.
+r16	This is reply number 12.
+r160	This is reply number 156.
+r161	This is reply number 157.
+r162	This is reply number 158.
+r163	This is reply number 159.
+r164	This is reply number 160.
+r165	This is reply number 161.
+r166	This is reply number 162.
+r167	This is reply number 163.
+r168	This is reply number 164.
+r169	This is reply number 165.
+r17	This is reply number 13.
+r170	This is reply number 166.
+r171	This is reply number 167.
+r172	This is reply number 168.
+r173	This is reply number 169.
+r174	This is reply number 170.
+r175	This is reply number 171.
+r176	This is reply number 172.
+r177	This is reply number 173.
+r178	This is reply number 174.
+r179	This is reply number 175.
+r18	This is reply number 14.
+r180	This is reply number 176.
+r181	This is reply number 177.
+r182	This is reply number 178.
+r183	This is reply number 179.
+r184	This is reply number 180.
+r185	This is reply number 181.
+r186	This is reply number 182.
+r187	This is reply number 183.
+r188	This is reply number 184.
+r189	This is reply number 185.
+r19	This is reply number 15.
+r190	This is reply number 186.
+r191	This is reply number 187.
+r192	This is reply number 188.
+r193	This is reply number 189.
+r194	This is reply number 190.
+r195	This is reply number 191.
+r196	This is reply number 192.
+r197	This is reply number 193.
+r198	This is reply number 194.
+r199	This is reply number 195.
+r2	Commands: TEACH key IS response | FORGET key | LIST | HELP
+r20	This is reply number 16.
+r200	This is reply number 196.
+r201	This is reply number 197.
+r202	This is reply number 198.
+r203	This is reply number 199.
+r204	This is reply number 200.
+r205	This is reply number 201.
+r206	This is reply number 202.
+r207	This is reply number 203.
+r208	This is reply number 204.
+r209	This is reply number 205.
+r21	This is reply number 17.
+r210	This is reply number 206.
+r211	This is reply number 207.
+r212	This is reply number 208.
+r213	This is reply number 209.
+r214	This is reply number 210.
+r215	This is reply number 211.
+r216	This is reply number 212.
+r217	This is reply number 213.
+r218	This is reply number 214.
+r219	This is reply number 215.
+r22	This is reply number 18.
+r220	This is reply number 216.
+r221	This is reply number 217.
+r222	This is reply number 218.
+r223	This is reply number 219.
+r224	This is reply number 220.
+r225	This is reply number 221.
+r226	This is reply number 222.
+r227	This is reply number 223.
+r228	This is reply number 224.
+r229	This is reply number 225.
+r23	This is reply number 19.
+r230	This is reply number 226.
+r231	This is reply number 227.
+r232	This is reply number 228.
+r233	This is reply number 229.
+r234	This is reply number 230.
+r235	This is reply number 231.
+r236	This is reply number 232.
+r237	This is reply number 233.
+r238	This is reply number 234.
+r239	This is reply number 235.
+r24	This is reply number 20.
+r240	This is reply number 236.
+r241	This is reply number 237.
+r242	This is reply number 238.
+r243	This is reply number 239.
+r244	This is reply number 240.
+r245	This is reply number 241.
+r246	This is reply number 242.
+r247	This is reply number 243.
+r248	This is reply number 244.
+r249	This is reply number 245.
+r25	This is reply number 21.
+r250	This is reply number 246.
+r251	This is reply number 247.
+r252	This is reply number 248.
+r253	This is reply number 249.
+r254	This is reply number 250.
+r255	This is reply number 251.
+r256	This is reply number 252.
+r257	This is reply number 253.
+r258	This is reply number 254.
+r259	This is reply number 255.
+r26	This is reply number 22.
+r260	This is reply number 256.
+r261	This is reply number 257.
+r262	This is reply number 258.
+r263	This is reply number 259.
+r264	This is reply number 260.
+r265	This is reply number 261.
+r266	This is reply number 262.
+r267	This is reply number 263.
+r268	This is reply number 264.
+r269	This is reply number 265.
+r27	This is reply number 23.
+r270	This is reply number 266.
+r271	This is reply number 267.
+r272	This is reply number 268.
+r273	This is reply number 269.
+r274	This is reply number 270.
+r275	This is reply number 271.
+r276	This is reply number 272.
+r277	This is reply number 273.
+r278	This is reply number 274.
+r279	This is reply number 275.
+r28	This is reply number 24.
+r280	This is reply number 276.
+r281	This is reply number 277.
+r282	This is reply number 278.
+r283	This is reply number 279.
+r284	This is reply number 280.
+r285	This is reply number 281.
+r286	This is reply number 282.
+r287	This is reply number 283.
+r288	This is reply number 284.
+r289	This is reply number 285.
+r29	This is reply number 25.
+r290	This is reply number 286.
+r291	This is reply number 287.
+r292	This is reply number 288.
+r293	This is reply number 289.
+r294	This is reply number 290.
+r295	This is reply number 291.
+r296	This is reply number 292.
+r297	This is reply number 293.
+r298	This is reply number 294.
+r299	This is reply number 295.
+r3	All systems operational.
+r30	This is reply number 26.
+r300	This is reply number 296.
+r301	This is reply number 297.
+r302	This is reply number 298.
+r303	This is reply number 299.
+r304	This is reply number 300.
+r305	This is reply number 301.
+r306	This is reply number 302.
+r307	This is reply number 303.
+r308	This is reply number 304.
+r309	This is reply number 305.
+r31	This is reply number 27.
+r310	This is reply number 306.
+r311	This is reply number 307.
+r312	This is reply number 308.
+r313	This is reply number 309.
+r314	This is reply number 310.
+r315	This is reply number 311.
+r316	This is reply number 312.
+r317	This is reply number 313.
+r318	This is reply number 314.
+r319	This is reply number 315.
+r32	This is reply number 28.
+r320	This is reply number 316.
+r321	This is reply number 317.
+r322	This is reply number 318.
+r323	This is reply number 319.
+r324	This is reply number 320.
+r325	This is reply number 321.
+r326	This is reply number 322.
+r327	This is reply number 323.
+r328	This is reply number 324.
+r329	This is reply number 325.
+r33	This is reply number 29.
+r330	This is reply number 326.
+r331	This is reply number 327.
+r332	This is reply number 328.
+r333	This is reply number 329.
+r334	This is reply number 330.
+r335	This is reply number 331.
+r336	This is reply number 332.
+r337	This is reply number 333.
+r338	This is reply number 334.
+r339	This is reply number 335.
+r34	This is reply number 30.
+r340	This is reply number 336.
+r341	This is reply number 337.
+r342	This is reply number 338.
+r343	This is reply number 339.
+r344	This is reply number 340.
+r345	This is reply number 341.
+r346	This is reply number 342.
+r347	This is reply number 343.
+r348	This is reply number 344.
+r349	This is reply number 345.
+r35	This is reply number 31.
+r350	This is reply number 346.
+r351	This is reply number 347.
+r352	This is reply number 348.
+r353	This is reply number 349.
+r354	This is reply number 350.
+r355	This is reply number 351.
+r356	This is reply number 352.
+r357	This is reply number 353.
+r358	This is reply number 354.
+r359	This is reply number 355.
+r36	This is reply number 32.
+r360	This is reply number 356.
+r361	This is reply number 357.
+r362	This is reply number 358.
+r363	This is reply number 359.
+r364	This is reply number 360.
+r365	This is reply number 361.
+r366	This is reply number 362.
+r367	This is reply number 363.
+r368	This is reply number 364.
+r369	This is reply number 365.
+r37	This is reply number 33.
+r370	This is reply number 366.
+r371	This is reply number 367.
+r372	This is reply number 368.
+r373	This is reply number 369.
+r374	This is reply number 370.
+r375	This is reply number 371.
+r376	This is reply number 372.
+r377	This is reply number 373.
+r378	This is reply number 374.
+r379	This is reply number 375.
+r38	This is reply number 34.
+r380	This is reply number 376.
+r381	This is reply number 377.
+r382	This is reply number 378.
+r383	This is reply number 379.
+r384	This is reply number 380.
+r385	This is reply number 381.
+r386	This is reply number 382.
+r387	This is reply number 383.
+r388	This is reply number 384.
+r389	This is reply number 385.
+r39	This is reply number 35.
+r390	This is reply number 386.
+r391	This is reply number 387.
+r392	This is reply number 388.
+r393	This is reply number 389.
+r394	This is reply number 390.
+r395	This is reply number 391.
+r396	This is reply number 392.
+r397	This is reply number 393.
+r398	This is reply number 394.
+r399	This is reply number 395.
+r4	a wing flying on a string
+r40	This is reply number 36.
+r400	This is reply number 396.
+r401	This is reply number 397.
+r402	This is reply number 398.
+r403	This is reply number 399.
+r404	This is reply number 400.
+r405	This is reply number 401.
+r406	This is reply number 402.
+r407	This is reply number 403.
+r408	This is reply number 404.
+r409	This is reply number 405.
+r41	This is reply number 37.
+r410	This is reply number 406.
+r411	This is reply number 407.
+r412	This is reply number 408.
+r413	This is reply number 409.
+r414	This is reply number 410.
+r415	This is reply number 411.
+r416	This is reply number 412.
+r417	This is reply number 413.
+r418	This is reply number 414.
+r419	This is reply number 415.
+r42	This is reply number 38.
+r420	This is reply number 416.
+r421	This is reply number 417.
+r422	This is reply number 418.
+r423	This is reply number 419.
+r424	This is reply number 420.
+r425	This is reply number 421.
+r426	This is reply number 422.
+r427	This is reply number 423.
+r428	This is reply number 424.
+r429	This is reply number 425.
+r43	This is reply number 39.
+r430	This is reply number 426.
+r431	This is reply number 427.
+r432	This is reply number 428.
+r433	This is reply number 429.
+r434	This is reply number 430.
+r435	This is reply number 431.
+r436	This is reply number 432.
+r437	This is reply number 433.
+r438	This is reply number 434.
+r439	This is reply number 435.
+r44	This is reply number 40.
+r440	This is reply number 436.
+r441	This is reply number 437.
+r442	This is reply number 438.
+r443	This is reply number 439.
+r444	This is reply number 440.
+r445	This is reply number 441.
+r446	This is reply number 442.
+r447	This is reply number 443.
+r448	This is reply number 444.
+r449	This is reply number 445.
+r45	This is reply number 41.
+r450	This is reply number 446.
+r451	This is reply number 447.
+r452	This is reply number 448.
+r453	This is reply number 449.
+r454	This is reply number 450.
+r455	This is reply number 451.
+r456	This is reply number 452.
+r457	This is reply number 453.
+r458	This is reply number 454.
+r459	This is reply number 455.
+r46	This is reply number 42.
+r460	This is reply number 456.
+r461	This is reply number 457.
+r462	This is reply number 458.
+r463	This is reply number 459.
+r464	This is reply number 460.
+r465	This is reply number 461.
+r466	This is reply number 462.
+r467	This is reply number 463.
+r468	This is reply number 464.
+r469	This is reply number 465.
+r47	This is reply number 43.
+r470	This is reply number 466.
+r471	This is reply number 467.
+r472	This is reply number 468.
+r473	This is reply number 469.
+r474	This is reply number 470.
+r475	This is reply number 471.
+r476	This is reply number 472.
+r477	This is reply number 473.
+r478	This is reply number 474.
+r479	This is reply number 475.
+r48	This is reply number 44.
+r480	This is reply number 476.
+r481	This is reply number 477.
+r482	This is reply number 478.
+r483	This is reply number 479.
+r484	This is reply number 480.
+r485	This is reply number 481.
+r486	This is reply number 482.
+r487	This is reply number 483.
+r488	This is reply number 484.
+r489	This is reply number 485.
+r49	This is reply number 45.
+r490	This is reply number 486.
+r491	This is reply number 487.
+r492	This is reply number 488.
+r493	This is reply number 489.
+r494	This is reply number 490.
+r495	This is reply number 491.
+r496	This is reply number 492.
+r497	This is reply number 493.
+r498	This is reply number 494.
+r499	This is reply number 495.
+r5	This is reply number 1.
+r50	This is reply number 46.
+r500	This is reply number 496.
+r501	This is reply number 497.
+r502	This is reply number 498.
+r503	This is reply number 499.
+r504	This is reply number 500.
+r505	This is reply number 501.
+r506	This is reply number 502.
+r507	This is reply number 503.
+r508	This is reply number 504.
+r509	This is reply number 505.
+r51	This is reply number 47.
+r510	This is reply number 506.
+r511	This is reply number 507.
+r512	This is reply number 508.
+r513	This is reply number 509.
+r514	This is reply number 510.
+r515	This is reply number 511.
+r516	This is reply number 512.
+r517	This is reply number 513.
+r518	This is reply number 514.
+r519	This is reply number 515.
+r52	This is reply number 48.
+r520	This is reply number 516.
+r521	This is reply number 517.
+r522	This is reply number 518.
+r523	This is reply number 519.
+r524	This is reply number 520.
+r525	This is reply number 521.
+r526	This is reply number 522.
+r527	This is reply number 523.
+r528	This is reply number 524.
+r529	This is reply number 525.
+r53	This is reply number 49.
+r530	This is reply number 526.
+r531	This is reply number 527.
+r532	This is reply number 528.
+r533	This is reply number 529.
+r534	This is reply number 530.
+r535	This is reply number 531.
+r536	This is reply number 532.
+r537	This is reply number 533.
+r538	This is reply number 534.
+r539	This is reply number 535.
+r54	This is reply number 50.
+r540	This is reply number 536.
+r541	This is reply number 537.
+r542	This is reply number 538.
+r543	This is reply number 539.
+r544	This is reply number 540.
+r545	This is reply number 541.
+r546	This is reply number 542.
+r547	This is reply number 543.
+r548	This is reply number 544.
+r549	This is reply number 545.
+r55	This is reply number 51.
+r550	This is reply number 546.
+r551	This is reply number 547.
+r552	This is reply number 548.
+r553	This is reply number 549.
+r554	This is reply number 550.
+r555	This is reply number 551.
+r556	This is reply number 552.
+r557	This is reply number 553.
+r558	This is reply number 554.
+r559	This is reply number 555.
+r56	This is reply number 52.
+r560	This is reply number 556.
+r561	This is reply number 557.
+r562	This is reply number 558.
+r563	This is reply number 559.
+r564	This is reply number 560.
+r565	This is reply number 561.
+r566	This is reply number 562.
+r567	This is reply number 563.
+r568	This is reply number 564.
+r569	This is reply number 565.
+r57	This is reply number 53.
+r570	This is reply number 566.
+r571	This is reply number 567.
+r572	This is reply number 568.
+r573	This is reply number 569.
+r574	This is reply number 570.
+r575	This is reply number 571.
+r576	This is reply number 572.
+r577	This is reply number 573.
+r578	This is reply number 574.
+r579	This is reply number 575.
+r58	This is reply number 54.
+r580	This is reply number 576.
+r581	This is reply number 577.
+r582	This is reply number 578.
+r583	This is reply number 579.
+r584	This is reply number 580.
+r585	This is reply number 581.
+r586	This is reply number 582.
+r587	This is reply number 583.
+r588	This is reply number 584.
+r589	This is reply number 585.
+r59	This is reply number 55.
+r590	This is reply number 586.
+r591	This is reply number 587.
+r592	This is reply number 588.
+r593	This is reply number 589.
+r594	This is reply number 590.
+r595	This is reply number 591.
+r596	This is reply number 592.
+r597	This is reply number 593.
+r598	This is reply number 594.
+r599	This is reply number 595.
+r6	This is reply number 2.
+r60	This is reply number 56.
+r600	This is reply number 596.
+r601	This is reply number 597.
+r602	This is reply number 598.
+r603	This is reply number 599.
+r604	This is reply number 600.
+r605	This is reply number 601.
+r606	This is reply number 602.
+r607	This is reply number 603.
+r608	This is reply number 604.
+r609	This is reply number 605.
+r61	This is reply number 57.
+r610	This is reply number 606.
+r611	This is reply number 607.
+r612	This is reply number 608.
+r613	This is reply number 609.
+r614	This is reply number 610.
+r615	This is reply number 611.
+r616	This is reply number 612.
+r617	This is reply number 613.
+r618	This is reply number 614.
+r619	This is reply number 615.
+r62	This is reply number 58.
+r620	This is reply number 616.
+r621	This is reply number 617.
+r622	This is reply number 618.
+r623	This is reply number 619.
+r624	This is reply number 620.
+r625	This is reply number 621.
+r626	This is reply number 622.
+r627	This is reply number 623.
+r628	This is reply number 624.
+r629	This is reply number 625.
+r63	This is reply number 59.
+r630	This is reply number 626.
+r631	This is reply number 627.
+r632	This is reply number 628.
+r633	This is reply number 629.
+r634	This is reply number 630.
+r635	This is reply number 631.
+r636	This is reply number 632.
+r637	This is reply number 633.
+r638	This is reply number 634.
+r639	This is reply number 635.
+r64	This is reply number 60.
+r640	This is reply number 636.
+r641	This is reply number 637.
+r642	This is reply number 638.
+r643	This is reply number 639.
+r644	This is reply number 640.
+r645	This is reply number 641.
+r646	This is reply number 642.
+r647	This is reply number 643.
+r648	This is reply number 644.
+r649	This is reply number 645.
+r65	This is reply number 61.
+r650	This is reply number 646.
+r651	This is reply number 647.
+r652	This is reply number 648.
+r653	This is reply number 649.
+r654	This is reply number 650.
+r655	This is reply number 651.
+r656	This is reply number 652.
+r657	This is reply number 653.
+r658	This is reply number 654.
+r659	This is reply number 655.
+r66	This is reply number 62.
+r660	This is reply number 656.
+r661	This is reply number 657.
+r662	This is reply number 658.
+r663	This is reply number 659.
+r664	This is reply number 660.
+r665	This is reply number 661.
+r666	This is reply number 662.
+r667	This is reply number 663.
+r668	This is reply number 664.
+r669	This is reply number 665.
+r67	This is reply number 63.
+r670	This is reply number 666.
+r671	This is reply number 667.
+r672	This is reply number 668.
+r673	This is reply number 669.
+r674	This is reply number 670.
+r675	This is reply number 671.
+r676	This is reply number 672.
+r677	This is reply number 673.
+r678	This is reply number 674.
+r679	This is reply number 675.
+r68	This is reply number 64.
+r680	This is reply number 676.
+r681	This is reply number 677.
+r682	This is reply number 678.
+r683	This is reply number 679.
+r684	This is reply number 680.
+r685	This is reply number 681.
+r686	This is reply number 682.
+r687	This is reply number 683.
+r688	This is reply number 684.
+r689	This is reply number 685.
+r69	This is reply number 65.
+r690	This is reply number 686.
+r691	This is reply number 687.
+r692	This is reply number 688.
+r693	This is reply number 689.
+r694	This is reply number 690.
+r695	This is reply number 691.
+r696	This is reply number 692.
+r697	This is reply number 693.
+r698	This is reply number 694.
+r699	This is reply number 695.
+r7	This is reply number 3.
+r70	This is reply number 66.
+r700	This is reply number 696.
+r701	This is reply number 697.
+r702	This is reply number 698.
+r703	This is reply number 699.
+r704	This is reply number 700.
+r705	This is reply number 701.
+r706	This is reply number 702.
+r707	This is reply number 703.
+r708	This is reply number 704.
+r709	This is reply number 705.
+r71	This is reply number 67.
+r710	This is reply number 706.
+r711	This is reply number 707.
+r712	This is reply number 708.
+r713	This is reply number 709.
+r714	This is reply number 710.
+r715	This is reply number 711.
+r716	This is reply number 712.
+r717	This is reply number 713.
+r718	This is reply number 714.
+r719	This is reply number 715.
+r72	This is reply number 68.
+r720	This is reply number 716.
+r721	This is reply number 717.
+r722	This is reply number 718.
+r723	This is reply number 719.
+r724	This is reply number 720.
+r725	This is reply number 721.
+r726	This is reply number 722.
+r727	This is reply number 723.
+r728	This is reply number 724.
+r729	This is reply number 725.
+r73	This is reply number 69.
+r730	This is reply number 726.
+r731	This is reply number 727.
+r732	This is reply number 728.
+r733	This is reply number 729.
+r734	This is reply number 730.
+r735	This is reply number 731.
+r736	This is reply number 732.
+r737	This is reply number 733.
+r738	This is reply number 734.
+r739	This is reply number 735.
+r74	This is reply number 70.
+r740	This is reply number 736.
+r741	This is reply number 737.
+r742	This is reply number 738.
+r743	This is reply number 739.
+r744	This is reply number 740.
+r745	This is reply number 741.
+r746	This is reply number 742.
+r747	This is reply number 743.
+r748	This is reply number 744.
+r749	This is reply number 745.
+r75	This is reply number 71.
+r750	This is reply number 746.
+r751	This is reply number 747.
+r752	This is reply number 748.
+r753	This is reply number 749.
+r754	This is reply number 750.
+r755	This is reply number 751.
+r756	This is reply number 752.
+r757	This is reply number 753.
+r758	This is reply number 754.
+r759	This is reply number 755.
+r76	This is reply number 72.
+r760	This is reply number 756.
+r761	This is reply number 757.
+r762	This is reply number 758.
+r763	This is reply number 759.
+r764	This is reply number 760.
+r765	This is reply number 761.
+r766	This is reply number 762.
+r767	This is reply number 763.
+r768	This is reply number 764.
+r769	This is reply number 765.
+r77	This is reply number 73.
+r770	This is reply number 766.
+r771	This is reply number 767.
+r772	This is reply number 768.
+r773	This is reply number 769.
+r774	This is reply number 770.
+r775	This is reply number 771.
+r776	This is reply number 772.
+r777	This is reply number 773.
+r778	This is reply number 774.
+r779	This is reply number 775.
+r78	This is reply number 74.
+r780	This is reply number 776.
+r781	This is reply number 777.
+r782	This is reply number 778.
+r783	This is reply number 779.
+r784	This is reply number 780.
+r785	This is reply number 781.
+r786	This is reply number 782.
+r787	This is reply number 783.
+r788	This is reply number 784.
+r789	This is reply number 785.
+r79	This is reply number 75.
+r790	This is reply number 786.
+r791	This is reply number 787.
+r792	This is reply number 788.
+r793	This is reply number 789.
+r794	This is reply number 790.
+r795	This is reply number 791.
+r796	This is reply number 792.
+r797	This is reply number 793.
+r798	This is reply number 794.
+r799	This is reply number 795.
+r8	This is reply number 4.
+r80	This is reply number 76.
+r800	This is reply number 796.
+r801	This is reply number 797.
+r802	This is reply number 798.
+r803	This is reply number 799.
+r804	This is reply number 800.
+r805	This is reply number 801.
+r806	This is reply number 802.
+r807	This is reply number 803.
+r808	This is reply number 804.
+r809	This is reply number 805.
+r81	This is reply number 77.
+r810	This is reply number 806.
+r811	This is reply number 807.
+r812	This is reply number 808.
+r813	This is reply number 809.
+r814	This is reply number 810.
+r815	This is reply number 811.
+r816	This is reply number 812.
+r817	This is reply number 813.
+r818	This is reply number 814.
+r819	This is reply number 815.
+r82	This is reply number 78.
+r820	This is reply number 816.
+r821	This is reply number 817.
+r822	This is reply number 818.
+r823	This is reply number 819.
+r824	This is reply number 820.
+r825	This is reply number 821.
+r826	This is reply number 822.
+r827	This is reply number 823.
+r828	This is reply number 824.
+r829	This is reply number 825.
+r83	This is reply number 79.
+r830	This is reply number 826.
+r831	This is reply number 827.
+r832	This is reply number 828.
+r833	This is reply number 829.
+r834	This is reply number 830.
+r835	This is reply number 831.
+r836	This is reply number 832.
+r837	This is reply number 833.
+r838	This is reply number 834.
+r839	This is reply number 835.
+r84	This is reply number 80.
+r840	This is reply number 836.
+r841	This is reply number 837.
+r842	This is reply number 838.
+r843	This is reply number 839.
+r844	This is reply number 840.
+r845	This is reply number 841.
+r846	This is reply number 842.
+r847	This is reply number 843.
+r848	This is reply number 844.
+r849	This is reply number 845.
+r85	This is reply number 81.
+r850	This is reply number 846.
+r851	This is reply number 847.
+r852	This is reply number 848.
+r853	This is reply number 849.
+r854	This is reply number 850.
+r855	This is reply number 851.
+r856	This is reply number 852.
+r857	This is reply number 853.
+r858	This is reply number 854.
+r859	This is reply number 855.
+r86	This is reply number 82.
+r860	This is reply number 856.
+r861	This is reply number 857.
+r862	This is reply number 858.
+r863	This is reply number 859.
+r864	This is reply number 860.
+r865	This is reply number 861.
+r866	This is reply number 862.
+r867	This is reply number 863.
+r868	This is reply number 864.
+r869	This is reply number 865.
+r87	This is reply number 83.
+r870	This is reply number 866.
+r871	This is reply number 867.
+r872	This is reply number 868.
+r873	This is reply number 869.
+r874	This is reply number 870.
+r875	This is reply number 871.
+r876	This is reply number 872.
+r877	This is reply number 873.
+r878	This is reply number 874.
+r879	This is reply number 875.
+r88	This is reply number 84.
+r880	This is reply number 876.
+r881	This is reply number 877.
+r882	This is reply number 878.
+r883	This is reply number 879.
+r884	This is reply number 880.
+r885	This is reply number 881.
+r886	This is reply number 882.
+r887	This is reply number 883.
+r888	This is reply number 884.
+r889	This is reply number 885.
+r89	This is reply number 85.
+r890	This is reply number 886.
+r891	This is reply number 887.
+r892	This is reply number 888.
+r893	This is reply number 889.
+r894	This is reply number 890.
+r895	This is reply number 891.
+r896	This is reply number 892.
+r897	This is reply number 893.
+r898	This is reply number 894.
+r899	This is reply number 895.
+r9	This is reply number 5.
+r90	This is reply number 86.
+r900	This is reply number 896.
+r901	This is reply number 897.
+r902	This is reply number 898.
+r903	This is reply number 899.
+r904	This is reply number 900.
+r905	This is reply number 901.
+r906	This is reply number 902.
+r907	This is reply number 903.
+r908	This is reply number 904.
+r909	This is reply number 905.
+r91	This is reply number 87.
+r910	This is reply number 906.
+r911	This is reply number 907.
+r912	This is reply number 908.
+r913	This is reply number 909.
+r914	This is reply number 910.
+r915	This is reply number 911.
+r916	This is reply number 912.
+r917	This is reply number 913.
+r918	This is reply number 914.
+r919	This is reply number 915.
+r92	This is reply number 88.
+r920	This is reply number 916.
+r921	This is reply number 917.
+r922	This is reply number 918.
+r923	This is reply number 919.
+r924	This is reply number 920.
+r925	This is reply number 921.
+r926	This is reply number 922.
+r927	This is reply number 923.
+r928	This is reply number 924.
+r929	This is reply number 925.
+r93	This is reply number 89.
+r930	This is reply number 926.
+r931	This is reply number 927.
+r932	This is reply number 928.
+r933	This is reply number 929.
+r934	This is reply number 930.
+r935	This is reply number 931.
+r936	This is reply number 932.
+r937	This is reply number 933.
+r938	This is reply number 934.
+r939	This is reply number 935.
+r94	This is reply number 90.
+r940	This is reply number 936.
+r941	This is reply number 937.
+r942	This is reply number 938.
+r943	This is reply number 939.
+r944	This is reply number 940.
+r945	This is reply number 941.
+r946	This is reply number 942.
+r947	This is reply number 943.
+r948	This is reply number 944.
+r949	This is reply number 945.
+r95	This is reply number 91.
+r950	This is reply number 946.
+r951	This is reply number 947.
+r952	This is reply number 948.
+r953	This is reply number 949.
+r954	This is reply number 950.
+r955	This is reply number 951.
+r956	This is reply number 952.
+r957	This is reply number 953.
+r958	This is reply number 954.
+r959	This is reply number 955.
+r96	This is reply number 92.
+r960	This is reply number 956.
+r961	This is reply number 957.
+r962	This is reply number 958.
+r963	This is reply number 959.
+r964	This is reply number 960.
+r965	This is reply number 961.
+r966	This is reply number 962.
+r967	This is reply number 963.
+r968	This is reply number 964.
+r969	This is reply number 965.
+r97	This is reply number 93.
+r970	This is reply number 966.
+r971	This is reply number 967.
+r972	This is reply number 968.
+r973	This is reply number 969.
+r974	This is reply number 970.
+r975	This is reply number 971.
+r976	This is reply number 972.
+r977	This is reply number 973.
+r978	This is reply number 974.
+r979	This is reply number 975.
+r98	This is reply number 94.
+r980	This is reply number 976.
+r981	This is reply number 977.
+r982	This is reply number 978.
+r983	This is reply number 979.
+r984	This is reply number 980.
+r985	This is reply number 981.
+r986	This is reply number 982.
+r987	This is reply number 983.
+r988	This is reply number 984.
+r989	This is reply number 985.
+r99	This is reply number 95.
+r990	This is reply number 986.
+r991	This is reply number 987.
+r992	This is reply number 988.
+r993	This is reply number 989.
+r994	This is reply number 990.
+r995	This is reply number 991.
+r996	This is reply number 992.
+r997	This is reply number 993.
+r998	This is reply number 994.
+r999	This is reply number 995.
