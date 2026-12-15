@@ -1,119 +1,119 @@
 #!/usr/bin/env python3
 """Knowledge base for the ESP32 English assistant, stored in SQLite.
 
-The database (assistant.db) is the source of truth. The sketch harness
-(assistant_sim) reads and writes assistant_store.txt, so:
-  kb.py import   pull assistant_store.txt and lessons.txt into the database
-  kb.py export   write the database back to assistant_store.txt
+assistant.db is the only store. The simulator (assistant_sim) reads and writes
+its kv table. The entries view shows the same data as one row per entry.
 
-Other commands:
-  kb.py list                 show every active entry
-  kb.py search WORD          find entries whose key or reply contains WORD
-  kb.py teach KEY IS REPLY   add or update an entry
-  kb.py forget KEY           deactivate an entry
-  kb.py stats                count entries
+  kb.py migrate            one-time: copy assistant_store.txt into assistant.db
+  kb.py import [FILE]      teach every TEACH line in FILE (default lessons.txt)
+  kb.py teach KEY IS REPLY add or update an entry
+  kb.py forget KEY         delete an entry
+  kb.py list               show every active entry
+  kb.py search WORD        find entries whose key or reply contains WORD
+  kb.py stats              count active and forgotten entries
+
+teach, forget and import run through assistant_sim, so they follow the same
+rules as the sketch. Build it first with build.sh.
 """
 import os
-import re
 import sqlite3
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DB_PATH = os.path.join(HERE, "assistant.db")
-STORE_PATH = os.path.join(HERE, "assistant_store.txt")
+DB_PATH = os.environ.get("ASSISTANT_DB", os.path.join(HERE, "assistant.db"))
+STORE_PATH = os.path.join(HERE, "assistant_store.txt")  # old journal, used by migrate only
 LESSONS_PATH = os.path.join(HERE, "lessons.txt")
+SIM_PATH = os.path.join(HERE, "assistant_sim")
 
-SCHEMA = """
-CREATE TABLE IF NOT EXISTS entries (
-    key        TEXT PRIMARY KEY COLLATE NOCASE,
-    resp       TEXT NOT NULL,
-    count      INTEGER NOT NULL DEFAULT 0,
-    active     INTEGER NOT NULL DEFAULT 1,
-    updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+KV_SQL = """
+CREATE TABLE IF NOT EXISTS kv (
+    name  TEXT PRIMARY KEY,
+    value TEXT NOT NULL
 );
-CREATE INDEX IF NOT EXISTS idx_entries_active ON entries(active);
+"""
+
+VIEW_SQL = """
+DROP VIEW IF EXISTS entries;
+CREATE VIEW entries AS
+SELECT CAST(substr(k.name, 2) AS INTEGER) AS slot,
+       k.value                            AS key,
+       r.value                            AS resp,
+       CAST(COALESCE(c.value, 0) AS INTEGER) AS count
+FROM kv k
+JOIN kv r ON r.name = 'r' || substr(k.name, 2)
+LEFT JOIN kv c ON c.name = 'c' || substr(k.name, 2)
+WHERE k.name GLOB 'k[0-9]*' AND k.value <> '';
 """
 
 
 def connect():
     db = sqlite3.connect(DB_PATH)
-    db.executescript(SCHEMA)
+    db.executescript(KV_SQL)
+    # An old-format entries table has to be migrated before the view can exist
+    kind = db.execute("SELECT type FROM sqlite_master WHERE name = 'entries'").fetchone()
+    if kind is None or kind[0] == "view":
+        db.executescript(VIEW_SQL)
     return db
 
 
-def upsert(db, key, resp, count=None):
-    key = key.strip().lower()
-    db.execute(
-        """INSERT INTO entries (key, resp, count, active, updated_at)
-           VALUES (?, ?, COALESCE(?, 0), 1, CURRENT_TIMESTAMP)
-           ON CONFLICT(key) DO UPDATE SET
-               resp = excluded.resp,
-               count = COALESCE(?, entries.count),
-               active = 1,
-               updated_at = CURRENT_TIMESTAMP""",
-        (key, resp, count, count),
-    )
-
-
-def read_store():
-    """Parse assistant_store.txt (key<TAB>value lines written by the Preferences shim)."""
-    if not os.path.exists(STORE_PATH):
-        return []
+def read_journal(path):
+    """Parse key<TAB>value lines; the last value for each name wins."""
     values = {}
-    with open(STORE_PATH, encoding="utf-8") as f:
+    with open(path, encoding="utf-8") as f:
         for line in f:
             if "\t" in line:
                 name, value = line.rstrip("\n").split("\t", 1)
                 values[name] = value
-    total = int(values.get("count", 0))
-    rows = []
-    for i in range(total):
-        key = values.get(f"k{i}", "")
-        if key:  # forgotten slots are saved with an empty key
-            rows.append((key, values.get(f"r{i}", ""), int(values.get(f"c{i}", 0))))
-    return rows
+    return values
 
 
-def read_lessons():
-    rows = []
-    if not os.path.exists(LESSONS_PATH):
-        return rows
-    with open(LESSONS_PATH, encoding="utf-8") as f:
-        for line in f:
-            m = re.match(r"TEACH (.+?) IS (.+)$", line.strip())
-            if m:
-                rows.append((m.group(1), m.group(2), None))
-    return rows
+def cmd_migrate(db):
+    if not os.path.exists(STORE_PATH):
+        sys.exit("assistant_store.txt not found; nothing to migrate.")
+    values = read_journal(STORE_PATH)
+    with db:
+        db.execute("DELETE FROM kv")
+        db.executemany("INSERT INTO kv (name, value) VALUES (?, ?)", values.items())
+    db.executescript("DROP TABLE IF EXISTS entries;" + VIEW_SQL)
+    active = db.execute("SELECT COUNT(*) FROM entries").fetchone()[0]
+    print(f"Migrated {len(values)} values; {active} active entries.")
+    print("Remove assistant_store.txt once you have checked the result.")
 
 
-def cmd_import(db):
-    store = read_store()
-    lessons = read_lessons()
-    for key, resp, count in store:
-        upsert(db, key, resp, count)
-    for key, resp, count in lessons:
-        upsert(db, key, resp, count)
-    db.commit()
-    print(f"Imported {len(store)} from store, {len(lessons)} from lessons.")
+def run_sim(lines):
+    """Feed lines to the simulator, which writes to assistant.db."""
+    if not os.path.exists(SIM_PATH):
+        sys.exit("assistant_sim not built. Run build.sh first.")
+    text = "\n".join(lines) + "\n"
+    result = subprocess.run(
+        [SIM_PATH], input=text, capture_output=True, text=True, cwd=HERE
+    )
+    return result.stdout
 
 
-def cmd_export(db):
-    rows = db.execute(
-        "SELECT key, resp, count FROM entries WHERE active = 1 ORDER BY rowid"
-    ).fetchall()
-    with open(STORE_PATH, "w", encoding="utf-8") as f:
-        for i, (key, resp, count) in enumerate(rows):
-            f.write(f"c{i}\t{count}\n")
-        for i, (key, resp, count) in enumerate(rows):
-            f.write(f"k{i}\t{key}\n")
-            f.write(f"r{i}\t{resp}\n")
-        f.write(f"count\t{len(rows)}\n")
-    print(f"Exported {len(rows)} entries to assistant_store.txt")
+def cmd_import(path):
+    with open(path, encoding="utf-8") as f:
+        lines = [line.strip() for line in f if line.startswith("TEACH ")]
+    run_sim(lines)
+    print(f"Taught {len(lines)} lines from {os.path.basename(path)}.")
+
+
+def cmd_teach(text):
+    if " IS " not in text:
+        sys.exit("Use: kb.py teach KEY IS REPLY")
+    run_sim([f"TEACH {text}"])
+    print("Stored.")
+
+
+def cmd_forget(key):
+    run_sim([f"FORGET {key}"])
+    print("Erased.")
 
 
 def cmd_list(db):
     for key, count in db.execute(
-        "SELECT key, count FROM entries WHERE active = 1 ORDER BY key"
+        "SELECT key, count FROM entries ORDER BY key"
     ):
         print(f"{key} ({count}x)")
 
@@ -121,52 +121,41 @@ def cmd_list(db):
 def cmd_search(db, word):
     like = f"%{word.lower()}%"
     for key, resp in db.execute(
-        "SELECT key, resp FROM entries WHERE active = 1 AND (key LIKE ? OR resp LIKE ?) ORDER BY key",
+        "SELECT key, resp FROM entries WHERE key LIKE ? OR resp LIKE ? ORDER BY key",
         (like, like),
     ):
         print(f"{key}: {resp}")
 
 
-def cmd_teach(db, text):
-    if " IS " not in text:
-        sys.exit("Use: kb.py teach KEY IS REPLY")
-    key, resp = text.split(" IS ", 1)
-    upsert(db, key, resp)
-    db.commit()
-    print("Stored.")
-
-
-def cmd_forget(db, key):
-    cur = db.execute("UPDATE entries SET active = 0 WHERE key = ?", (key.strip().lower(),))
-    db.commit()
-    print("Erased." if cur.rowcount else "No such entry.")
-
-
 def cmd_stats(db):
-    total, active = db.execute(
-        "SELECT COUNT(*), SUM(active) FROM entries"
-    ).fetchone()
-    print(f"{active or 0} active entries ({total} rows including forgotten)")
+    active = db.execute("SELECT COUNT(*) FROM entries").fetchone()[0]
+    slots = db.execute(
+        "SELECT COUNT(*) FROM kv WHERE name GLOB 'k[0-9]*'"
+    ).fetchone()[0]
+    print(f"{active} active entries ({slots - active} forgotten slots)")
 
 
 def main(argv):
     if len(argv) < 2:
         print(__doc__)
         return
-    db = connect()
     cmd, args = argv[1], argv[2:]
+    if cmd == "teach" and args:
+        cmd_teach(" ".join(args))
+        return
+    if cmd == "forget" and args:
+        cmd_forget(" ".join(args))
+        return
     if cmd == "import":
-        cmd_import(db)
-    elif cmd == "export":
-        cmd_export(db)
+        cmd_import(args[0] if args else LESSONS_PATH)
+        return
+    db = connect()
+    if cmd == "migrate":
+        cmd_migrate(db)
     elif cmd == "list":
         cmd_list(db)
     elif cmd == "search" and args:
         cmd_search(db, " ".join(args))
-    elif cmd == "teach" and args:
-        cmd_teach(db, " ".join(args))
-    elif cmd == "forget" and args:
-        cmd_forget(db, " ".join(args))
     elif cmd == "stats":
         cmd_stats(db)
     else:

@@ -1,101 +1,105 @@
 # Project Summary: Tiny AI on Low-End Hardware
 
-This document summarizes everything explored in this session: hardware compute ideas, Z80 limitations, ESP32 software engines, and the final English assistant code.
+This document summarizes the project: the hardware ideas explored, the software
+engines built, the English assistant in its current form, and how to run it on a
+Linux PC.
 
 ## 1. The Core Problem
 
-You wanted to build artificial intelligence / language capability on very small, simple hardware (originally a Z80, then an ESP32).
+The goal was artificial intelligence or language capability on very small, simple
+hardware (originally a Z80, then an ESP32).
 
 ### Hard Limits Discovered
 - **Z80**: No hardware multiply, kilobytes of RAM, single-digit MHz clock. Cannot run a real LLM or even a small neural network.
-- **LLMs require matmul**: Transformers are stacks of matrix multiplications. There is no statistical shortcut (logs, shifts, lookup tables, or gates) that replaces matmul for general language.
-- **Insects vs silicon**: Biological brains are analog, massively parallel, compute-in-memory, and evolved for 500 million years. Silicon gates are digital, serial, and separate memory from compute. Efficiency gaps are architectural, not just gate count.
+- **LLMs require matmul**: Transformers are stacks of matrix multiplications. No statistical shortcut (logs, shifts, lookup tables, or gates) replaces matmul for general language.
+- **Insects vs silicon**: Biological brains are analog, massively parallel, compute-in-memory. Silicon gates are digital, serial, and separate memory from compute. The efficiency gap is architectural, not just gate count.
 
 ## 2. Hardware Ideas Explored
 
 ### A. Optical Matrix Multiplier
 - **Concept**: LEDs → LCD mask → photodiodes. Light intensity = input `x`, LCD transmittance = weight `W`, photodiode sum = output `y = W·x`.
-- **Reality**: A standard ST7920 LCD is binary (on/off pixels), not analog. You cannot get continuous weights like `0.7` from one pixel without time-multiplexing or bit planes.
-- **Projector + Camera variant**: Scales to thousands of pixels per frame, but still needs a PC/Pi to drive the projector and read the camera. A Z80 cannot handle that I/O.
+- **Reality**: A standard ST7920 LCD is binary (on/off pixels), so continuous weights need time-multiplexing or bit planes.
+- **Projector + Camera variant**: Scales to thousands of pixels per frame, but needs a PC or Pi to drive it. A Z80 cannot handle that I/O.
 - **Verdict**: Good science demo, not a practical path to language on a Z80.
 
 ### B. Op-Amp Analog Matmul
-- **Concept**: Resistor summing amplifier. `Vout = −Σ(Rf/Rj · Vin)`. Ohm's law multiplies; Kirchhoff's current law adds for free.
-- **Reality**: Works for one layer. Stacking layers needs many op-amps. Setting weights means trimming resistors or using digital pots.
-- **Verdict**: Buildable on a breadboard, fast analog compute, but limited to tiny networks.
+- **Concept**: Resistor summing amplifier. `Vout = −Σ(Rf/Rj · Vin)`. Ohm's law multiplies; Kirchhoff's current law adds.
+- **Reality**: Works for one layer. Stacking layers needs many op-amps, and setting weights means trimming resistors or using digital pots.
+- **Verdict**: Buildable on a breadboard, fast analog compute, limited to tiny networks.
 
 ### C. Chua Chaos Circuit Reservoir
-- **Concept**: A chaotic oscillator (2 capacitors, 1 inductor, nonlinear resistor) acts as a "reservoir tank." Drive it with input, sample its state, train only an output readout layer.
-- **Reality**: Great for time-series prediction, waveform classification, keyword spotting. Terrible for language (no discrete tokens, no long-term memory, no grammar).
+- **Concept**: A chaotic oscillator acts as a "reservoir tank." Drive it with input, sample its state, train only an output readout layer.
+- **Reality**: Good for time-series prediction, waveform classification, keyword spotting. Poor for language (no discrete tokens, no long-term memory, no grammar).
 - **Verdict**: Interesting analog computer, not a language model.
 
 ## 3. Software Engines Built
 
 ### A. Z80 Keyword Chatbot (ELIZA-style)
 - Fixed table of keyword → response pairs in RAM.
-- Exact first-word matching.
-- Lost on power cycle.
-- Fits in under 1 KB.
+- Exact first-word matching. Lost on power cycle. Fits in under 1 KB.
 
-### B. ESP32 Self-Modifying English Assistant (`esp32_english_assistant.ino`)
-- Dynamic table in heap (hundreds of entries).
-- Persistent storage in ESP32 flash via `Preferences`.
-- Runtime learning: `TEACH key IS response`.
+### B. ESP32 English Assistant (`esp32_english_assistant.ino`)
+- Keyword-based replies with whole-word matching. Common words are ignored, and an exact key match wins.
+- Runtime learning with `TEACH key IS response`, `FORGET key`, `LIST`, `HELP`.
 - Context follow-up: `"it"` / `"that"` refers to the last topic.
-- Case-insensitive fuzzy matching (keyword containment scoring).
-- Template variables: `{topic}`, `{turn}`.
-- Commands: `TEACH`, `FORGET`, `LIST`, `HELP`.
+- Template variables in replies: `{topic}`, `{turn}`.
+- Storage is keyed (`k`, `r`, `c` per slot) and saves only the entry that changed.
+- Forgotten slots are reused, and a word index keeps queries fast as the table grows.
+- Replies use a short, robotic "Robby" voice.
+- Written for the Arduino framework with `Preferences` as its store. The PC harness below is what has been run and tested.
 
 ### C. Tiny Self-Growing Character LLM (C++)
-- Order-4 character-level n-gram model.
-- Learns byte transitions from any text fed via `TRAIN`.
-- Generates text via weighted sampling.
-- Self-growing: its own output feeds back into training.
-- Persisted to flash via `SAVE` / `LOAD`.
+- Order-4 character-level n-gram model. Learns byte transitions from text fed via `TRAIN`.
+- Generates text by weighted sampling. Persisted via `SAVE` / `LOAD`.
+- Earlier prototype; not part of the current deliverable.
 
-## 4. Robby the Robot Persona
-A variant of the ESP32 assistant was written with a *Forbidden Planet* Robby personality:
-- Formal, third-person speech.
-- References to Altair IV, Dr. Morbius, the Krell.
-- Prime directive flavor text ("I may not injure a human being...").
-- 187 languages claim.
+## 4. Current Deliverable
 
-## 5. Final Deliverable: English-Only ESP32 Assistant
+### The English assistant on a Linux PC (`host_sim/`)
 
-**File**: `esp32_english_assistant.ino`
+The target machine is a Linux PC, so the sketch runs there unchanged, through two shims:
 
-This is the clean, production-ready version. It:
-- Runs on any ESP32 (Arduino framework).
-- Needs no external hardware (Serial only).
-- Learns new English replies at runtime.
-- Remembers them after reboot.
-- Stays within a narrow, explainable rule-based model (no hallucinations, no matrix math).
+- `Arduino.h`: the Arduino `String`, `Serial` (stdin/stdout) and `printf` the sketch uses.
+- `Preferences.h`: the sketch's `Preferences` calls, stored in SQLite (`assistant.db`, table `kv`).
+
+Other files:
+- `build.sh`: builds `assistant_sim` with g++ and the SQLite runtime library.
+- `kb.py`: manages the knowledge base (`stats`, `list`, `search`, `teach`, `forget`, `import`, `migrate`).
+- `lessons.txt`: English basics, numbers, colours, days, weather, food, animals, family, body, places, science, electronics, geography, history and grammar, as `TEACH` lines.
+- `README.md`: usage, commands, matching rules and limits.
+
+### Status
+- The knowledge base holds 1,128 active entries: the four built-in replies, the 129 lessons, and 995 filler entries (`topic1` to `topic995`) that were added for a capacity test. The filler entries can be removed with `kb.py forget`.
+- Tested: teach, query, forget and restart; slot reuse; the `kb.py` commands; the cross-check against the old text store (1,128 entries, matching).
+- Speed: teaching 20,000 entries takes about 1.7 s. 100 queries against 20,000 entries take about 0.26 s.
+- Not done: the sketch has not been built for an actual ESP32 board. The in-RAM table and key index would need a flash file system and more memory there, but the target is now the PC.
 
 ### Example Session
 ```
 > hello
-Hello. How can I help you?
+Greetings. This unit is ready to assist.
 > TEACH bread IS Bread is made from flour, water, yeast, and salt.
-Learned.
+Instruction stored.
 > bread
 Bread is made from flour, water, yeast, and salt.
 > it
 Regarding bread. Bread is made from flour, water, yeast, and salt.
 > FORGET bread
-Forgotten.
+Instruction erased.
+> bread
+Unable to compute reply. Instruction required: TEACH keyword IS response
 ```
 
-## 6. What Was NOT Built (And Why)
-- **Real LLM on Z80/ESP32**: Impossible. Needs megabytes of RAM and hardware multiply.
+## 5. Limits
+- **Real LLM on Z80/ESP32**: Not possible. It needs megabytes of RAM and hardware multiply.
 - **Optical language computer**: No mechanism for discrete tokens, syntax, or large vocabularies.
-- **Self-modifying code on Z80**: Technically possible but dangerous and unnecessary; data tables in RAM are safer and sufficient.
+- **Keyword matching**: replies depend on matching words, so an off-topic question can get a loosely related answer. Syntax and meaning are not modelled.
 
-## 7. Next Steps (Optional)
-- Add a web server (`WiFi.h` + `WebServer.h`) to teach the assistant from a browser.
-- Add a small OLED display for standalone operation.
-- Add EEPROM wear-leveling if teaching thousands of entries.
-- Port the character-level n-gram model to the ESP32 for generative text.
+## 6. Next Steps (Optional)
+- Add a web interface on the PC that calls the same engine.
+- Add a sentence-level matcher (for example, scoring phrases rather than single words).
+- Port the character-level n-gram model to the PC for generative text.
 
 ---
-*Session date: 2026-12-15*  
+*Session date: 2026-12-15*
 *Working directory: /home/sj/light matrix/*

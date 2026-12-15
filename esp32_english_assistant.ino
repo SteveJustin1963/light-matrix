@@ -24,6 +24,8 @@
 #include <Arduino.h>
 #include <Preferences.h>
 #include <vector>
+#include <string>
+#include <unordered_map>
 #include <algorithm>
 #include <cctype>
 
@@ -39,6 +41,11 @@ struct Entry {
 
 Preferences prefs;
 std::vector<Entry> table;
+// Key -> slot in table, and slots freed by FORGET, so lookups avoid scanning
+std::unordered_map<std::string, size_t> keyIndex;
+std::vector<size_t> freeSlots;
+// Meaningful key word -> slots whose key contains it, so queries check few entries
+std::unordered_map<std::string, std::vector<size_t>> wordIndex;
 char contextTopic[128] = "";
 int turnCount = 0;
 
@@ -68,16 +75,39 @@ static bool isStopword(const char* w) {
   return false;
 }
 
-static void saveTable() {
-  prefs.begin("english", false);
-  prefs.putUInt("count", table.size());
-  for (size_t i = 0; i < table.size(); ++i) {
-    char k[16];
-    // Forgotten entries are saved with an empty key so they stay inactive on reload
-    sprintf(k, "k%zu", i); prefs.putString(k, table[i].active ? table[i].key : "");
-    sprintf(k, "r%zu", i); prefs.putString(k, table[i].resp);
-    sprintf(k, "c%zu", i); prefs.putUInt(k, table[i].count);
+// Split s into words made of letters and digits
+static void splitWords(const char* s, std::vector<std::string>& out) {
+  std::string word;
+  for (const char* p = s;; ++p) {
+    if (isalnum((unsigned char)*p)) {
+      word += *p;
+      continue;
+    }
+    if (!word.empty()) out.push_back(word);
+    word.clear();
+    if (!*p) break;
   }
+}
+
+// Add an entry's meaningful key words to the word index
+static void indexKey(size_t idx) {
+  std::vector<std::string> words;
+  splitWords(table[idx].key, words);
+  for (auto& w : words) {
+    if (!isStopword(w.c_str())) wordIndex[w].push_back(idx);
+  }
+}
+
+// Save one entry instead of rewriting the whole table
+static void saveEntry(const Entry* e) {
+  size_t i = e - table.data();
+  prefs.begin("english", false);
+  char k[16];
+  // Forgotten entries are saved with an empty key so they stay inactive on reload
+  sprintf(k, "k%zu", i); prefs.putString(k, e->active ? e->key : "");
+  sprintf(k, "r%zu", i); prefs.putString(k, e->resp);
+  sprintf(k, "c%zu", i); prefs.putUInt(k, e->count);
+  prefs.putUInt("count", table.size());
   prefs.end();
 }
 
@@ -85,9 +115,11 @@ static void loadTable() {
   prefs.begin("english", true);
   unsigned n = prefs.getUInt("count", 0);
   table.clear();
+  keyIndex.clear();
+  freeSlots.clear();
+  wordIndex.clear();
   for (unsigned i = 0; i < n; ++i) {
-    Entry e;
-    memset(&e, 0, sizeof(e));
+    Entry e = Entry();
     char k[16];
     sprintf(k, "k%u", i);
     strncpy(e.key, prefs.getString(k, "").c_str(), KEY_LEN - 1);
@@ -97,6 +129,12 @@ static void loadTable() {
     e.count = prefs.getUInt(k, 0);
     e.active = strlen(e.key) > 0;
     table.push_back(e);
+    if (e.active) {
+      keyIndex[e.key] = table.size() - 1;
+      indexKey(table.size() - 1);
+    } else {
+      freeSlots.push_back(table.size() - 1);
+    }
   }
   prefs.end();
 }
@@ -106,10 +144,8 @@ static Entry* findEntry(const char* key) {
   strncpy(k, key, KEY_LEN - 1);
   k[KEY_LEN - 1] = 0;
   toLower(k);
-  for (auto& e : table) {
-    if (e.active && strcmp(e.key, k) == 0) return &e;
-  }
-  return nullptr;
+  auto it = keyIndex.find(k);
+  return it == keyIndex.end() ? nullptr : &table[it->second];
 }
 
 static void teach(const char* key, const char* resp) {
@@ -124,21 +160,22 @@ static void teach(const char* key, const char* resp) {
     e->count++;
   } else {
     // Reuse a forgotten slot before growing the table
-    Entry* slot = nullptr;
-    for (auto& s : table) {
-      if (!s.active) { slot = &s; break; }
-    }
-    if (!slot) {
+    Entry* slot;
+    if (!freeSlots.empty()) {
+      slot = &table[freeSlots.back()];
+      freeSlots.pop_back();
+    } else {
       table.emplace_back();
       slot = &table.back();
     }
-    memset(slot, 0, sizeof(*slot));
-    slot->active = true;  // memset zeroed the default, so set it explicitly
+    *slot = Entry();
     strncpy(slot->key, k, KEY_LEN - 1);
     strncpy(slot->resp, resp, RESP_LEN - 1);
     slot->count = 1;
+    keyIndex[std::string(slot->key)] = slot - table.data();
+    indexKey(slot - table.data());
   }
-  saveTable();
+  saveEntry(findEntry(k));
 }
 
 static void forget(const char* key) {
@@ -148,7 +185,9 @@ static void forget(const char* key) {
   Entry* e = findEntry(k);
   if (e) {
     e->active = false;
-    saveTable();
+    keyIndex.erase(std::string(e->key));
+    freeSlots.push_back(e - table.data());
+    saveEntry(e);
   }
 }
 
@@ -171,7 +210,7 @@ static std::string respond(const char* input) {
       if (e) {
         r += e->resp;
         e->count++;
-        saveTable();
+        saveEntry(e);
         return r;
       }
       return r + "No further data.";
@@ -179,19 +218,31 @@ static std::string respond(const char* input) {
     return "Reference unknown. State the subject.";
   }
 
-  // Score active entries: exact key match wins, then whole-word keyword matches
+  // Candidates: an exact key match, plus entries sharing a word with the input
+  std::vector<size_t> cand;
+  auto exact = keyIndex.find(in);
+  if (exact != keyIndex.end()) cand.push_back(exact->second);
+  std::vector<std::string> inWords;
+  splitWords(in, inWords);
+  for (auto& w : inWords) {
+    if (isStopword(w.c_str())) continue;
+    auto hit = wordIndex.find(w);
+    if (hit != wordIndex.end()) cand.insert(cand.end(), hit->second.begin(), hit->second.end());
+  }
+  std::sort(cand.begin(), cand.end());
+  cand.erase(std::unique(cand.begin(), cand.end()), cand.end());
+
+  // Score candidates: exact key match wins, then whole-word keyword matches
   int bestScore = 0;
   Entry* best = nullptr;
-  for (auto& e : table) {
+  for (size_t idx : cand) {
+    Entry& e = table[idx];
     if (!e.active) continue;
     int score = strcmp(in, e.key) == 0 ? 100 : 0;
-    char tmp[KEY_LEN];
-    strncpy(tmp, e.key, KEY_LEN - 1);
-    tmp[KEY_LEN - 1] = 0;
-    char* tok = strtok(tmp, " ");
-    while (tok) {
-      if (!isStopword(tok) && hasWord(in, tok)) score++;
-      tok = strtok(nullptr, " ");
+    std::vector<std::string> keyWords;
+    splitWords(e.key, keyWords);
+    for (auto& w : keyWords) {
+      if (!isStopword(w.c_str()) && hasWord(in, w.c_str())) score++;
     }
     if (score > 0) score += e.count / 10;
     if (score > bestScore) {
@@ -203,7 +254,7 @@ static std::string respond(const char* input) {
   if (best && bestScore > 0) {
     strncpy(contextTopic, best->key, 127);
     best->count++;
-    saveTable();
+    saveEntry(best);
     std::string r = best->resp;
     size_t pos;
     while ((pos = r.find("{topic}")) != std::string::npos)
